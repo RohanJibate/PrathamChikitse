@@ -1,0 +1,731 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-05-01",
+  "language": "mr",
+  "categories": [
+    {
+      "id": "heart_attack",
+      "name": "हृदयविकाराचा झटका",
+      "icon": "🫀",
+      "severity": "critical",
+      "keywords": [
+        "heart attack",
+        "chest pain",
+        "heart",
+        "cardiac",
+        "breathless",
+        "sweating",
+        "arm pain",
+        "jaw pain"
+      ],
+      "description": "रक्तप्रवाह खंडित झाल्यावर हृदयविकाराचा झटका येतो. त्वरित कारवाई करणे अत्यंत आवश्यक आहे.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "त्वरित 108 किंवा स्थानिक आपत्कालीन क्रमांकावर कॉल करा",
+        "व्यक्तीला आरामदायी स्थितीत बसवा आणि विश्रांती घेऊ द्या",
+        "छाती आणि मानेभोवतीचे कोणतेही घट्ट कपडे सैल करा",
+        "जर व्यक्तीला नायट्रोग्लिसरीन लिहून दिले असेल, तर त्यांना ते घेण्यास मदत करा",
+        "जर ॲलर्जी नसेल आणि शुद्धीवर असेल तर एस्पिरिन (325mg) द्या",
+        "श्वासोच्छ्वास आणि शुद्धीवर सतत लक्ष ठेवा",
+        "व्यक्ती प्रतिसाद देत नसेल तर सीपीआर (CPR) करण्यास तयार राहा"
+      ],
+      "doList": [
+        "आपत्कालीन सेवांना त्वरित बोलवा",
+        "व्यक्तीला शांत आणि स्थिर ठेवा",
+        "घट्ट कपडे सैल करा",
+        "ॲलर्जी नसल्यास एस्पिरिन द्या",
+        "महत्त्वाच्या चिन्हांवर लक्ष ठेवा",
+        "लक्षणे सुरू झाल्याची वेळ नोंदवा"
+      ],
+      "dontList": [
+        "व्यक्तीला चालवू नका किंवा स्वतःला थकवू देऊ नका",
+        "लक्षणे सौम्य वाटली तरी त्याकडे दुर्लक्ष करू नका",
+        "जर व्यक्ती बेशुद्ध असेल तर पाणी देऊ नका",
+        "आपत्कालीन सेवांना कॉल करण्यास उशीर करू नका",
+        "व्यक्तीला एकटे सोडू नका"
+      ],
+      "whenToCallEmergency": "त्वरित 108 वर कॉल करा. हृदयविकाराच्या झटक्यात प्रत्येक मिनिट महत्त्वाचा असतो.",
+      "preventionTips": [
+        "संतृप्त चरबी कमी असलेला निरोगी आहार घ्या",
+        "दररोज किमान 30 मिनिटे नियमित व्यायाम करा",
+        "रक्तदाब आणि कोलेस्ट्रॉल नियंत्रित करा",
+        "धूम्रपान सोडा आणि अल्कोहोल मर्यादित करा",
+        "तणावाचे प्रभावीपणे व्यवस्थापन करा"
+      ]
+    },
+    {
+      "id": "snake_bite",
+      "name": "साप चावणे",
+      "icon": "🐍",
+      "severity": "critical",
+      "keywords": [
+        "snake",
+        "bite",
+        "venom",
+        "cobra",
+        "viper",
+        "krait",
+        "snake bite",
+        "serpent"
+      ],
+      "description": "सापाचे चावणे विषारी आणि जीवघेणे असू शकते. त्वरित आणि अचूक प्रतिसाद आवश्यक आहे.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "आणखी चावा टाळण्यासाठी सापापासून दूर जा",
+        "त्वरित 108 वर कॉल करा किंवा जवळच्या रुग्णालयात धाव घ्या",
+        "विषाचा प्रसार कमी करण्यासाठी व्यक्तीला शांत आणि स्थिर ठेवा",
+        "चाव्याच्या ठिकाणाजवळील दागिने आणि घट्ट कपडे काढून टाका",
+        "चावलेला अवयव स्थिर ठेवा आणि हृदयाच्या पातळीच्या खाली ठेवा",
+        "सूजची कडा पेनने चिन्हांकित करा आणि वेळ नोंदवा",
+        "ओळखण्यासाठी सापाचे स्वरूप लक्षात ठेवण्याचा प्रयत्न करा"
+      ],
+      "doList": [
+        "बाधित व्यक्तीला शांत आणि स्थिर ठेवा",
+        "चावलेला अवयव स्प्लिंटसह स्थिर करा",
+        "अंगठ्या, घड्याळे, घट्ट कपडे काढून टाका",
+        "शक्य तितक्या लवकर अँटी-व्हेनम असलेल्या रुग्णालयात जा",
+        "चावल्याची वेळ नोंदवा",
+        "सुरक्षित असल्यास सापाचा फोटो काढा"
+      ],
+      "dontList": [
+        "जखम कापू नका किंवा विष चोखण्याचा प्रयत्न करू नका",
+        "टूर्निक्वेट (tourniquet) लावू नका",
+        "बर्फ किंवा कोल्ड पॅक लावू नका",
+        "व्यक्तीला अल्कोहोल किंवा कॅफिन देऊ नका",
+        "साप पकडण्याचा किंवा मारण्याचा प्रयत्न करू नका",
+        "इलेक्ट्रिक शॉक देऊ नका"
+      ],
+      "whenToCallEmergency": "सर्व साप चावल्याच्या प्रकरणांसाठी त्वरित 108 वर कॉल करा. प्रत्येक चावा संभाव्य विषारी माना.",
+      "preventionTips": [
+        "साप असलेल्या भागात बूट आणि लांब पँट घाला",
+        "रात्री चालताना टॉर्च वापरा",
+        "कधीही छिद्रांमध्ये किंवा खडकांखाली हात घालू नका",
+        "उंदीर आकर्षित होऊ नये म्हणून परिसर स्वच्छ ठेवा",
+        "पावसाळ्यात सतर्क राहा"
+      ]
+    },
+    {
+      "id": "choking",
+      "name": "श्वास कोंडणे",
+      "icon": "😰",
+      "severity": "critical",
+      "keywords": [
+        "choking",
+        "choke",
+        "throat",
+        "airway",
+        "blocked",
+        "cant breathe",
+        "food stuck",
+        "suffocating"
+      ],
+      "description": "जेव्हा एखादी वस्तू वायुमार्ग अडवते तेव्हा श्वास कोंडणे (Choking) घडते. त्वरित कृती जीव वाचवू शकते.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "व्यक्तीला विचारा: तुम्हाला खोकता येते का? तुम्हाला बोलता येते का?",
+        "जर ते जोरात खोकू शकत असतील तर खोकला चालू ठेवण्यास प्रोत्साहित करा",
+        "जर त्यांना श्वास घेता येत नसेल किंवा बोलता येत नसेल, तर त्यांच्या मागे उभे राहा",
+        "तुमची मूठ त्यांच्या नाभीच्या वर ठेवा",
+        "दुसऱ्या हाताने मूठ पकडा आणि आतून वरच्या दिशेने जोरात दाबा",
+        "वस्तू बाहेर पडेपर्यंत पोटाचे धक्के (abdominal thrusts) चालू ठेवा",
+        "व्यक्ती बेशुद्ध झाल्यास, सीपीआर (CPR) सुरू करा आणि 108 ला कॉल करा"
+      ],
+      "doList": [
+        "जर व्यक्ती अजूनही थोडा श्वास घेऊ शकत असेल तर खोकण्यास प्रोत्साहित करा",
+        "प्रौढांसाठी हेइमलिच युक्ती (Heimlich maneuver) करा",
+        "लहान मुलांसाठी: 5 पाठीवर थापा आणि नंतर 5 छातीवर दाब",
+        "वस्तू लवकर बाहेर न पडल्यास 108 ला कॉल करा",
+        "व्यक्ती बेशुद्ध झाल्यास सीपीआर सुरू करा"
+      ],
+      "dontList": [
+        "अंधाधुंद बोटांनी वस्तू काढण्याचा प्रयत्न करू नका",
+        "शुद्धीवर असलेल्या प्रौढ व्यक्तीच्या पाठीवर थापू नका (हेइमलिच वापरा)",
+        "वस्तू खाली ढकलण्यासाठी पाणी देऊ नका",
+        "घाबरू नका - पटकन आणि शांतपणे वागा"
+      ],
+      "whenToCallEmergency": "जर व्यक्ती श्वास घेऊ शकत नसेल, बोलू शकत नसेल किंवा खोकू शकत नसेल किंवा ती बेशुद्ध झाली असेल तर 108 ला कॉल करा.",
+      "preventionTips": [
+        "अन्न नीट चावून हळूहळू खा",
+        "लहान वस्तू मुलांपासून दूर ठेवा",
+        "लहान मुलांसाठी अन्नाचे छोटे तुकडे करा",
+        "जेवताना बोलणे किंवा हसणे टाळा",
+        "हेइमलिच युक्ती शिकून घ्या"
+      ]
+    },
+    {
+      "id": "severe_bleeding",
+      "name": "तीव्र रक्तस्त्राव",
+      "icon": "🩸",
+      "severity": "critical",
+      "keywords": [
+        "bleeding",
+        "blood",
+        "cut",
+        "wound",
+        "hemorrhage",
+        "laceration",
+        "gash",
+        "blood loss"
+      ],
+      "description": "तीव्र रक्तस्त्राव काही मिनिटांत जीवघेणा ठरू शकतो. त्वरित दाब देणे अत्यंत आवश्यक आहे.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "गंभीर किंवा अनियंत्रित रक्तस्त्रावासाठी 108 वर कॉल करा",
+        "स्वच्छ कापड किंवा पट्टीने थेट आणि जोरात दाब द्या",
+        "रक्त कापडातून बाहेर आल्यास ते काढू नका - त्यावर आणखी थर लावा",
+        "शक्य असल्यास जखमी भाग हृदयाच्या पातळीच्या वर उचला",
+        "जर रक्तस्त्राव हातापायाला असेल, तर शेवटचा उपाय म्हणून टूर्निक्वेट वापरा",
+        "धक्का टाळण्यासाठी व्यक्तीला झोपवून उबदार ठेवा",
+        "शुद्धीवर असणे आणि श्वासोच्छवासावर लक्ष ठेवा"
+      ],
+      "doList": [
+        "त्वरित थेट दाब द्या",
+        "स्वच्छ कापड, कापूस किंवा कपड्याचा पट्टी म्हणून वापर करा",
+        "जखम हृदयाच्या पातळीच्या वर उचला",
+        "व्यक्तीला उबदार आणि शांत ठेवा",
+        "गरज भासल्यास दाब बिंदूंवर दाब द्या"
+      ],
+      "dontList": [
+        "जखमेत रुतलेल्या वस्तू काढू नका",
+        "रक्ताने भिजलेल्या पट्ट्या काढू नका - त्यावर नवीन पट्टी लावा",
+        "अत्यंत गरज असल्याशिवाय टूर्निक्वेट वापरू नका",
+        "शस्त्रक्रिया लागण्याची शक्यता असल्याने अन्न किंवा पाणी देऊ नका"
+      ],
+      "whenToCallEmergency": "10 मिनिटे दाब दिल्यानंतरही रक्तस्त्राव थांबत नसेल, किंवा रक्त जोराने उडत असेल तर 108 वर कॉल करा.",
+      "preventionTips": [
+        "धारदार वस्तू काळजीपूर्वक हाताळा",
+        "प्रथमोपचार संच (first aid kit) उपलब्ध ठेवा",
+        "जखमेच्या काळजीची मूलभूत तंत्रे शिका",
+        "धोकादायक कामांदरम्यान संरक्षणात्मक साधने वापरा"
+      ]
+    },
+    {
+      "id": "burns",
+      "name": "भाजणे",
+      "icon": "🔥",
+      "severity": "high",
+      "keywords": [
+        "burn",
+        "fire",
+        "scald",
+        "hot water",
+        "steam",
+        "chemical burn",
+        "acid",
+        "heat"
+      ],
+      "description": "भाजल्याचे प्रकार किरकोळ ते जीवघेणे असू शकतात. योग्य प्रथमोपचार पुढील नुकसान टाळतो.",
+      "urgencyLevel": 4,
+      "immediateSteps": [
+        "व्यक्तीला भाजलेल्या ठिकाणापासून लांब हलवा",
+        "भाजलेला भाग थंड (अतिथंड नाही) वाहत्या पाण्याखाली 10-20 मिनिटे धरा",
+        "भाजलेल्या भागाजवळील कपडे आणि दागिने काढून टाका (चिकटलेले नसल्यास)",
+        "भाजलेला भाग निर्जंतुक, न चिकटणाऱ्या पट्टीने सैलसर झाकून ठेवा",
+        "रासायनिक भाजल्यास, किमान 20 मिनिटे पाण्याने धुवा",
+        "बर्फ, लोणी, टूथपेस्ट किंवा घरगुती उपाय लावू नका",
+        "तळहातापेक्षा मोठ्या भाजलेल्या भागासाठी वैद्यकीय मदत घ्या"
+      ],
+      "doList": [
+        "10-20 मिनिटे वाहत्या पाण्याखाली थंड करा",
+        "निर्जंतुक पट्टीने सैलसर झाका",
+        "गरज असल्यास वेदनाशामक औषध घ्या",
+        "व्यक्तीला हायड्रेटेड ठेवा",
+        "धक्क्याच्या (shock) लक्षणांवर लक्ष ठेवा"
+      ],
+      "dontList": [
+        "भाजलेल्या भागावर थेट बर्फ लावू नका",
+        "लोणी, तेल किंवा टूथपेस्ट लावू नका",
+        "फोड फोडू नका",
+        "भाजलेल्या भागाला चिकटलेले कपडे काढू नका",
+        "भाजलेल्या भागावर कापूस वापरू नका"
+      ],
+      "whenToCallEmergency": "मोठ्या भागावर भाजणे, चेहरा/हात/सांधे यावर भाजणे किंवा व्यक्तीला धक्क्याची लक्षणे दिसल्यास 108 वर कॉल करा.",
+      "preventionTips": [
+        "गरम पदार्थ मुलांपासून लांब ठेवा",
+        "आंघोळीपूर्वी पाण्याचे तापमान तपासा",
+        "स्वयंपाक करताना ओव्हन मिट्स वापरा",
+        "अग्निशमन यंत्र उपलब्ध ठेवा",
+        "धूर शोधक (smoke detectors) बसवा"
+      ]
+    },
+    {
+      "id": "fractures",
+      "name": "Fractures",
+      "icon": "🦴",
+      "severity": "high",
+      "keywords": [
+        "fracture",
+        "broken bone",
+        "break",
+        "sprain",
+        "fall",
+        "injury",
+        "bone",
+        "crack"
+      ],
+      "description": "A fracture is a broken bone. Proper immobilization prevents further injury.",
+      "urgencyLevel": 3,
+      "immediateSteps": [
+        "Keep the person still - do not move the injured area",
+        "Call 108 for open fractures or suspected spine/neck injury",
+        "Immobilize the injured area using a splint or padding",
+        "Apply ice wrapped in cloth to reduce swelling (20 min on/off)",
+        "Elevate the injured limb if possible",
+        "Control any bleeding with gentle pressure",
+        "Watch for signs of shock"
+      ],
+      "doList": [
+        "Immobilize the area above and below the fracture",
+        "Apply ice wrapped in cloth",
+        "Keep the person comfortable and warm",
+        "Support the injury with pillows or padding",
+        "Get medical imaging to confirm fracture type"
+      ],
+      "dontList": [
+        "Do NOT try to straighten or realign the bone",
+        "Do NOT move the person if spine injury is suspected",
+        "Do NOT apply ice directly to skin",
+        "Do NOT let the person bear weight on the injury"
+      ],
+      "whenToCallEmergency": "Call 108 for open fractures, suspected spine/neck injuries, or if the person cannot move.",
+      "preventionTips": [
+        "Ensure adequate calcium and vitamin D intake",
+        "Use proper safety equipment during sports",
+        "Remove tripping hazards from home",
+        "Wear appropriate footwear",
+        "Exercise regularly to strengthen bones"
+      ]
+    },
+    {
+      "id": "drowning",
+      "name": "बुडणे",
+      "icon": "🌊",
+      "severity": "critical",
+      "keywords": [
+        "drowning",
+        "water",
+        "swimming",
+        "pool",
+        "river",
+        "submerged",
+        "underwater",
+        "cant swim"
+      ],
+      "description": "Drowning can cause death in minutes. Every second counts for rescue and resuscitation.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "Call 108 immediately",
+        "Remove the person from water without putting yourself at risk",
+        "Check for breathing and consciousness",
+        "If not breathing, begin rescue breaths immediately",
+        "Start CPR: 30 chest compressions, 2 rescue breaths",
+        "Continue CPR until emergency services arrive",
+        "Place in recovery position if breathing resumes"
+      ],
+      "doList": [
+        "Call for help immediately",
+        "Use a reaching aid (pole, rope) to rescue if possible",
+        "Begin CPR immediately if not breathing",
+        "Keep the person warm after rescue",
+        "Get medical evaluation even if person seems fine"
+      ],
+      "dontList": [
+        "Do NOT jump in if you are not a strong swimmer",
+        "Do NOT try to drain water from lungs",
+        "Do NOT give up CPR too soon",
+        "Do NOT leave the person alone after rescue"
+      ],
+      "whenToCallEmergency": "Call 108 immediately for any drowning incident. Even near-drowning needs medical evaluation.",
+      "preventionTips": [
+        "Learn to swim",
+        "Never swim alone",
+        "Supervise children near water at all times",
+        "Use life jackets when boating",
+        "Avoid alcohol near water"
+      ]
+    },
+    {
+      "id": "electric_shock",
+      "name": "विजेचा धक्का",
+      "icon": "⚡",
+      "severity": "critical",
+      "keywords": [
+        "electric",
+        "shock",
+        "electrocution",
+        "current",
+        "wire",
+        "lightning",
+        "voltage",
+        "electrocuted"
+      ],
+      "description": "Electrical injuries can cause internal damage not visible externally. Immediate medical care is essential.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "Do NOT touch the person if they are still in contact with the source",
+        "Turn off the power source if safely possible",
+        "Call 108 immediately",
+        "Use a dry, non-conductive object to separate person from source",
+        "Check for breathing and pulse",
+        "Begin CPR if the person is not breathing",
+        "Cover any burns with sterile bandage"
+      ],
+      "doList": [
+        "Ensure the power source is off before touching the person",
+        "Call emergency services immediately",
+        "Begin CPR if needed",
+        "Treat any visible burns",
+        "Monitor for cardiac abnormalities"
+      ],
+      "dontList": [
+        "Do NOT touch someone still connected to electrical source",
+        "Do NOT use wet objects to separate from source",
+        "Do NOT move the person if spine injury is suspected",
+        "Do NOT underestimate internal injuries"
+      ],
+      "whenToCallEmergency": "Call 108 for ALL electrical injuries. Internal damage may not be visible.",
+      "preventionTips": [
+        "Keep electrical appliances away from water",
+        "Use circuit breakers and grounding",
+        "Do not use damaged electrical cords",
+        "Cover unused outlets around children",
+        "Stay indoors during lightning storms"
+      ]
+    },
+    {
+      "id": "poisoning",
+      "name": "विषबाधा",
+      "icon": "☠️",
+      "severity": "critical",
+      "keywords": [
+        "poison",
+        "toxic",
+        "ingested",
+        "swallowed",
+        "chemical",
+        "overdose",
+        "vomiting",
+        "pesticide"
+      ],
+      "description": "Poisoning requires specific treatment depending on the substance. Quick identification is crucial.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "Call 108 or poison control immediately",
+        "Identify the substance if possible - keep the container",
+        "If conscious, do not induce vomiting unless told by medical professional",
+        "If poison is on skin, remove contaminated clothing and rinse with water",
+        "If poison is inhaled, move to fresh air immediately",
+        "If unconscious, place in recovery position",
+        "Monitor breathing and be ready to perform CPR"
+      ],
+      "doList": [
+        "Call poison control or 108 immediately",
+        "Keep the substance container for identification",
+        "Note the time and amount of exposure",
+        "Rinse skin or eyes if exposed to chemicals",
+        "Keep the person calm"
+      ],
+      "dontList": [
+        "Do NOT induce vomiting unless directed by medical professional",
+        "Do NOT give anything by mouth to an unconscious person",
+        "Do NOT wait for symptoms to appear before calling for help",
+        "Do NOT neutralize poison with another substance"
+      ],
+      "whenToCallEmergency": "Call 108 immediately for any suspected poisoning.",
+      "preventionTips": [
+        "Store chemicals and medicines out of children's reach",
+        "Keep products in original labeled containers",
+        "Never mix cleaning products",
+        "Read labels before using any chemical product",
+        "Install carbon monoxide detectors"
+      ]
+    },
+    {
+      "id": "fainting",
+      "name": "Fainting / Unconsciousness",
+      "icon": "😵",
+      "severity": "high",
+      "keywords": [
+        "faint",
+        "unconscious",
+        "collapse",
+        "passed out",
+        "dizzy",
+        "blackout",
+        "syncope",
+        "unresponsive"
+      ],
+      "description": "Fainting is a temporary loss of consciousness due to reduced blood flow to the brain.",
+      "urgencyLevel": 3,
+      "immediateSteps": [
+        "Catch the person or guide them safely to the ground",
+        "Lay them flat on their back",
+        "Elevate their legs about 12 inches above heart level",
+        "Loosen any tight clothing, belts, or collars",
+        "Check for breathing and pulse",
+        "If not breathing, call 108 and begin CPR",
+        "When they regain consciousness, have them stay lying down for 10 minutes"
+      ],
+      "doList": [
+        "Lay the person flat and elevate legs",
+        "Ensure adequate air circulation",
+        "Offer water once fully conscious",
+        "Check for injuries from the fall",
+        "Monitor for repeated episodes"
+      ],
+      "dontList": [
+        "Do NOT splash water on the face",
+        "Do NOT slap the person",
+        "Do NOT give food or water while unconscious",
+        "Do NOT prop them up in a sitting position"
+      ],
+      "whenToCallEmergency": "Call 108 if the person does not regain consciousness within 1 minute, or if they have chest pain, difficulty breathing, or seizures.",
+      "preventionTips": [
+        "Stay hydrated",
+        "Avoid standing for long periods",
+        "Get up slowly from lying or sitting position",
+        "Eat regular meals",
+        "Manage stress and anxiety"
+      ]
+    },
+    {
+      "id": "allergic_reaction",
+      "name": "Allergic Reaction",
+      "icon": "🤧",
+      "severity": "critical",
+      "keywords": [
+        "allergy",
+        "allergic",
+        "anaphylaxis",
+        "swelling",
+        "hives",
+        "rash",
+        "epinephrine",
+        "reaction"
+      ],
+      "description": "Severe allergic reactions (anaphylaxis) can be fatal within minutes without treatment.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "Call 108 immediately for severe reactions",
+        "Use an epinephrine auto-injector (EpiPen) if available",
+        "Inject into outer thigh, even through clothing",
+        "Have the person lie down with legs elevated",
+        "If breathing is difficult, allow them to sit up",
+        "Loosen tight clothing",
+        "Be prepared to perform CPR if needed"
+      ],
+      "doList": [
+        "Administer epinephrine immediately if available",
+        "Call emergency services",
+        "Note the allergen that caused the reaction",
+        "Monitor breathing and consciousness",
+        "A second dose of epinephrine may be given after 5-15 minutes"
+      ],
+      "dontList": [
+        "Do NOT wait to see if symptoms improve on their own",
+        "Do NOT have the person stand or walk",
+        "Do NOT give oral medications if swallowing is difficult",
+        "Do NOT assume antihistamines alone will stop anaphylaxis"
+      ],
+      "whenToCallEmergency": "Call 108 immediately for any signs of anaphylaxis: difficulty breathing, swelling of throat/tongue, rapid pulse drop.",
+      "preventionTips": [
+        "Carry an epinephrine auto-injector if prescribed",
+        "Wear a medical alert bracelet",
+        "Inform others of your allergies",
+        "Read food labels carefully",
+        "Avoid known allergens"
+      ]
+    },
+    {
+      "id": "seizures",
+      "name": "Seizures",
+      "icon": "⚠️",
+      "severity": "high",
+      "keywords": [
+        "seizure",
+        "epilepsy",
+        "convulsion",
+        "fit",
+        "shaking",
+        "tremor",
+        "spasm"
+      ],
+      "description": "Seizures involve uncontrolled electrical activity in the brain causing convulsions.",
+      "urgencyLevel": 4,
+      "immediateSteps": [
+        "Clear the area of hard or sharp objects",
+        "Cushion their head with something soft",
+        "Time the seizure - note when it started",
+        "Do NOT restrain the person or put anything in their mouth",
+        "Turn them on their side (recovery position) after convulsions stop",
+        "Stay with them until fully recovered",
+        "Call 108 if seizure lasts more than 5 minutes"
+      ],
+      "doList": [
+        "Protect from injury by clearing surroundings",
+        "Time the seizure",
+        "Place in recovery position after convulsions",
+        "Stay calm and reassure them when they recover",
+        "Note what happened for medical professionals"
+      ],
+      "dontList": [
+        "Do NOT restrain the person",
+        "Do NOT put anything in their mouth",
+        "Do NOT try to hold them down",
+        "Do NOT give food or water until fully alert",
+        "Do NOT panic"
+      ],
+      "whenToCallEmergency": "Call 108 if seizure lasts over 5 minutes, if it is the first seizure, if the person is injured, pregnant, or does not regain consciousness.",
+      "preventionTips": [
+        "Take prescribed anti-seizure medication regularly",
+        "Get adequate sleep",
+        "Manage stress levels",
+        "Avoid known seizure triggers",
+        "Wear a medical ID"
+      ]
+    },
+    {
+      "id": "heat_stroke",
+      "name": "Heat Stroke",
+      "icon": "🌡️",
+      "severity": "critical",
+      "keywords": [
+        "heat stroke",
+        "heat",
+        "sun",
+        "sunstroke",
+        "overheating",
+        "dehydration",
+        "hot",
+        "temperature"
+      ],
+      "description": "Heat stroke is a medical emergency where body temperature exceeds 104°F (40°C).",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "Call 108 immediately - heat stroke is a medical emergency",
+        "Move the person to a cool, shaded area",
+        "Remove excess clothing",
+        "Cool the person rapidly: apply ice packs to neck, armpits, groin",
+        "Fan the person while misting with cool water",
+        "If conscious, give small sips of cool water",
+        "Monitor temperature and consciousness"
+      ],
+      "doList": [
+        "Move to cool environment immediately",
+        "Cool the body as quickly as possible",
+        "Apply cold compresses to pulse points",
+        "Give cool water if conscious",
+        "Monitor body temperature"
+      ],
+      "dontList": [
+        "Do NOT give aspirin or acetaminophen for heat stroke fever",
+        "Do NOT give fluids if unconscious",
+        "Do NOT use alcohol rubs to cool the body",
+        "Do NOT ignore early warning signs like cramping or exhaustion"
+      ],
+      "whenToCallEmergency": "Call 108 immediately. Heat stroke can cause organ damage and death.",
+      "preventionTips": [
+        "Stay hydrated in hot weather",
+        "Avoid outdoor activity during peak heat hours",
+        "Wear light, loose-fitting clothing",
+        "Never leave anyone in a parked car",
+        "Take breaks in shade during physical activity"
+      ]
+    },
+    {
+      "id": "dog_bite",
+      "name": "Dog Bite",
+      "icon": "🐕",
+      "severity": "high",
+      "keywords": [
+        "dog bite",
+        "bite",
+        "rabies",
+        "animal bite",
+        "dog attack",
+        "wound",
+        "dog"
+      ],
+      "description": "Dog bites can cause infection and rabies. Proper wound care and medical follow-up are essential.",
+      "urgencyLevel": 3,
+      "immediateSteps": [
+        "Move to safety away from the animal",
+        "Wash the wound thoroughly with soap and running water for 10-15 minutes",
+        "Apply an antiseptic solution like povidone-iodine",
+        "Control bleeding with clean cloth and gentle pressure",
+        "Cover with a sterile bandage",
+        "Note details about the dog (owned/stray, vaccinated status)",
+        "Visit hospital for anti-rabies treatment within 24 hours"
+      ],
+      "doList": [
+        "Wash wound extensively with soap and water",
+        "Apply antiseptic",
+        "Get anti-rabies vaccination as prescribed",
+        "Complete the full course of vaccination",
+        "Report stray dog bites to local authorities"
+      ],
+      "dontList": [
+        "Do NOT suture the wound immediately (increases rabies risk)",
+        "Do NOT apply home remedies like turmeric or chili",
+        "Do NOT ignore even minor bites or scratches",
+        "Do NOT delay anti-rabies treatment"
+      ],
+      "whenToCallEmergency": "Seek medical care immediately for all dog bites. Rabies is 100% fatal once symptoms appear but 100% preventable with timely vaccination.",
+      "preventionTips": [
+        "Avoid approaching unfamiliar dogs",
+        "Do not disturb dogs while eating or sleeping",
+        "Teach children how to behave around dogs",
+        "Vaccinate pet dogs against rabies",
+        "Report stray dog issues to local authorities"
+      ]
+    },
+    {
+      "id": "asthma_attack",
+      "name": "Asthma Attack",
+      "icon": "🫁",
+      "severity": "high",
+      "keywords": [
+        "asthma",
+        "breathing",
+        "inhaler",
+        "wheeze",
+        "cough",
+        "chest tight",
+        "bronchial",
+        "respiratory"
+      ],
+      "description": "An asthma attack causes airway narrowing making breathing difficult. Quick treatment prevents escalation.",
+      "urgencyLevel": 4,
+      "immediateSteps": [
+        "Help the person sit upright - do not lay them down",
+        "Help them use their rescue inhaler (usually blue) - 1 puff every 30-60 seconds, max 10 puffs",
+        "Stay calm and encourage slow, deep breaths",
+        "Loosen tight clothing around neck and chest",
+        "If no inhaler is available, call 108 immediately",
+        "If no improvement after inhaler, call 108",
+        "Move away from any known triggers (dust, smoke, allergens)"
+      ],
+      "doList": [
+        "Help them sit upright",
+        "Assist with rescue inhaler",
+        "Keep them calm",
+        "Remove from trigger environment",
+        "Call 108 if inhaler does not help"
+      ],
+      "dontList": [
+        "Do NOT lay the person down",
+        "Do NOT give them cold water",
+        "Do NOT panic - it will worsen their anxiety",
+        "Do NOT delay using the inhaler"
+      ],
+      "whenToCallEmergency": "Call 108 if the inhaler does not provide relief, lips/fingers turn blue, difficulty speaking, or the person is getting worse.",
+      "preventionTips": [
+        "Always carry a rescue inhaler",
+        "Identify and avoid triggers",
+        "Take preventive medications as prescribed",
+        "Keep living spaces clean and dust-free",
+        "Have an asthma action plan"
+      ]
+    }
+  ]
+}

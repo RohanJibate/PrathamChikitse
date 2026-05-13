@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">ప్రథమ చికిత్స</string>
+    <string name="home_subtitle">అత్యవసర ప్రథమ చికిత్స గైడ్</string>
+    <string name="search_placeholder">అత్యవసర పరిస్థితులను శోధించండి...</string>
+    <string name="quick_actions">త్వరిత చర్యలు</string>
+    <string name="call_108">108కి కాల్ చేయండి</string>
+    <string name="ai_assist">AI సహాయం</string>
+    <string name="hospitals">ఆసుపత్రులు</string>
+    <string name="search_results">శోధన ఫలితాలు</string>
+    <string name="recently_viewed">ఇటీవల చూసినవి</string>
+    <string name="all_emergencies">అన్ని అత్యవసర పరిస్థితులు</string>
+    <string name="view_all">అన్నీ చూడండి</string>
+
+    <!-- Settings -->
+    <string name="settings">సెట్టింగ్‌లు</string>
+    <string name="general">సాధారణ</string>
+    <string name="language">భాష</string>
+    <string name="theme_mode">థీమ్ మోడ్</string>
+    <string name="accessibility">యాక్సెసిబిలిటీ</string>
+    <string name="high_contrast">హై కాంట్రాస్ట్ మోడ్</string>
+    <string name="large_text">పెద్ద వచనం</string>
+    <string name="senior_mode">సీనియర్ మోడ్</string>
+    <string name="haptic_feedback">హాప్టిక్ ఫీడ్‌బ్యాక్</string>
+    <string name="voice_first">వాయిస్-ఫస్ట్ మోడ్</string>
+    <string name="about">గురించి</string>
+    <string name="disclaimer">వైద్య నిరాకరణ</string>
+
+    <!-- SOS -->
+    <string name="sos_mode">SOS మోడ్</string>
+    <string name="tap_to_cancel">రద్దు చేయడానికి ట్యాప్ చేయండి</string>
+    <string name="calling_emergency">అత్యవసర సేవలకు కాల్ చేస్తోంది</string>
+    <string name="emergency_contacts">అత్యవసర పరిచయాలు</string>
+    <string name="add_contact">పరిచయాన్ని జోడించు</string>
+
+    <!-- Assistant -->
+    <string name="assistant_title">AI సహాయకుడు</string>
+    <string name="type_message">మీ అత్యవసర పరిస్థితిని టైప్ చేయండి...</string>
+    <string name="send">పంపండి</string>
+
+    <!-- Hospitals -->
+    <string name="nearby_hospitals">సమీపంలోని ఆసుపత్రులు</string>
+    <string name="search_hospitals">ఆసుపత్రుల కోసం శోధించండి...</string>
+    <string name="call">కాల్</string>
+    <string name="directions">దిశలు</string>
+
+    <!-- Emergency Detail -->
+    <string name="immediate_steps">తక్షణ చర్యలు</string>
+    <string name="do_list">ఏం చేయాలి</string>
+    <string name="dont_list">ఏం చేయకూడదు</string>
+    <string name="when_to_call">108కి ఎప్పుడు కాల్ చేయాలి</string>
+    <string name="prevention">నివారణ చిట్కాలు</string>
+    <string name="step_prefix">దశ</string>
+
+    <!-- Learning -->
+    <string name="learning_center">లెర్నింగ్ సెంటర్</string>
+    <string name="modules">మాడ్యూల్స్</string>
+    <string name="myths_facts">అపోహలు &amp; వాస్తవాలు</string>
+    <string name="assistant_welcome">నేను మీ అత్యవసర సహాయకుడిని. అత్యవసర పరిస్థితిని వివరించండి, నేను తక్షణ మార్గదర్శకత్వాన్ని అందిస్తాను.\n\nఉదాహరణలు: "పాము కాటు", "వ్యక్తి స్పృహ తప్పిపోయాడు", "సమీప ఆసుపత్రి"</string>
+    <string name="hospitals_near_you">మీ లొకేషన్ సమీపంలోని అగ్ర ఆసుపత్రులు ఇక్కడ ఉన్నాయి:</string>
+    <string name="hospitals_no_location">లొకేషన్ అందుబాటులో లేదు. బెంగళూరులోని అగ్ర ఆసుపత్రులు:</string>
+</resources>

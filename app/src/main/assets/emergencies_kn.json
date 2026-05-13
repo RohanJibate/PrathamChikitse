@@ -1,0 +1,731 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-05-01",
+  "language": "kn",
+  "categories": [
+    {
+      "id": "heart_attack",
+      "name": "ಹೃದಯಾಘಾತ",
+      "icon": "🫀",
+      "severity": "critical",
+      "keywords": [
+        "heart attack",
+        "chest pain",
+        "heart",
+        "cardiac",
+        "breathless",
+        "sweating",
+        "arm pain",
+        "jaw pain"
+      ],
+      "description": "ರಕ್ತದ ಹರಿವು ತಡೆಯಲ್ಪಟ್ಟಾಗ ಹೃದಯಾಘಾತ ಸಂಭವಿಸುತ್ತದೆ. ತಕ್ಷಣದ ಕ್ರಮ ಅಗತ್ಯ.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "ತಕ್ಷಣವೇ 108 ಅಥವಾ ಸ್ಥಳೀಯ ತುರ್ತು ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ",
+        "ವ್ಯಕ್ತಿಯನ್ನು ಆರಾಮದಾಯಕ ಸ್ಥಿತಿಯಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಲು ಅಥವಾ ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಸಹಾಯ ಮಾಡಿ",
+        "ಎದೆ ಮತ್ತು ಕುತ್ತಿಗೆಯ ಸುತ್ತಲಿನ ಯಾವುದೇ ಬಿಗಿಯಾದ ಬಟ್ಟೆಯನ್ನು ಸಡಿಲಗೊಳಿಸಿ",
+        "ವ್ಯಕ್ತಿಗೆ ನೈಟ್ರೋಗ್ಲಿಸರಿನ್ ಸೂಚಿಸಿದ್ದರೆ, ಅದನ್ನು ತೆಗೆದುಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡಿ",
+        "ಅಲರ್ಜಿ ಇಲ್ಲದಿದ್ದರೆ ಮತ್ತು ಪ್ರಜ್ಞೆ ಇದ್ದರೆ ಆಸ್ಪಿರಿನ್ (325mg) ನೀಡಿ",
+        "ಉಸಿರಾಟ ಮತ್ತು ಪ್ರಜ್ಞೆಯನ್ನು ನಿರಂತರವಾಗಿ ಗಮನಿಸಿ",
+        "ವ್ಯಕ್ತಿಯು ಪ್ರತಿಕ್ರಿಯಿಸದಿದ್ದರೆ ಸಿಪಿಆರ್ (CPR) ಮಾಡಲು ಸಿದ್ಧರಾಗಿರಿ"
+      ],
+      "doList": [
+        "ತಕ್ಷಣ ತುರ್ತು ಸೇವೆಗಳಿಗೆ ಕರೆ ಮಾಡಿ",
+        "ವ್ಯಕ್ತಿಯನ್ನು ಶಾಂತವಾಗಿ ಮತ್ತು ನಿಶ್ಚಲವಾಗಿ ಇರಿಸಿ",
+        "ಬಿಗಿಯಾದ ಬಟ್ಟೆಯನ್ನು ಸಡಿಲಗೊಳಿಸಿ",
+        "ಅಲರ್ಜಿ ಇಲ್ಲದಿದ್ದರೆ ಆಸ್ಪಿರಿನ್ ನೀಡಿ",
+        "ಪ್ರಮುಖ ಚಿಹ್ನೆಗಳನ್ನು ಗಮನಿಸಿ",
+        "ರೋಗಲಕ್ಷಣಗಳು ಪ್ರಾರಂಭವಾದ ಸಮಯವನ್ನು ಗಮನಿಸಿ"
+      ],
+      "dontList": [
+        "ವ್ಯಕ್ತಿಯನ್ನು ನಡೆಯಲು ಅಥವಾ ಶ್ರಮಿಸಲು ಬಿಡಬೇಡಿ",
+        "ಸೌಮ್ಯವಾಗಿದ್ದರೂ ರೋಗಲಕ್ಷಣಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ",
+        "ವ್ಯಕ್ತಿ ಪ್ರಜ್ಞಾಹೀನರಾಗಿದ್ದರೆ ನೀರು ಕೊಡಬೇಡಿ",
+        "ತುರ್ತು ಸೇವೆಗಳಿಗೆ ಕರೆ ಮಾಡಲು ವಿಳಂಬ ಮಾಡಬೇಡಿ",
+        "ವ್ಯಕ್ತಿಯನ್ನು ಒಬ್ಬಂಟಿಯಾಗಿ ಬಿಡಬೇಡಿ"
+      ],
+      "whenToCallEmergency": "ತಕ್ಷಣ 108 ಗೆ ಕರೆ ಮಾಡಿ. ಹೃದಯಾಘಾತದ ಸಮಯದಲ್ಲಿ ಪ್ರತಿ ನಿಮಿಷವೂ ಮುಖ್ಯವಾಗಿದೆ.",
+      "preventionTips": [
+        "ಸಂತೃಪ್ತ ಕೊಬ್ಬು ಕಡಿಮೆ ಇರುವ ಆರೋಗ್ಯಕರ ಆಹಾರವನ್ನು ಸೇವಿಸಿ",
+        "ದಿನಕ್ಕೆ ಕನಿಷ್ಠ 30 ನಿಮಿಷಗಳ ಕಾಲ ನಿಯಮಿತವಾಗಿ ವ್ಯಾಯಾಮ ಮಾಡಿ",
+        "ರಕ್ತದೊತ್ತಡ ಮತ್ತು ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ನಿಯಂತ್ರಿಸಿ",
+        "ಧೂಮಪಾನವನ್ನು ತ್ಯಜಿಸಿ ಮತ್ತು ಮದ್ಯಪಾನವನ್ನು ಮಿತಿಗೊಳಿಸಿ",
+        "ಒತ್ತಡವನ್ನು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ನಿರ್ವಹಿಸಿ"
+      ]
+    },
+    {
+      "id": "snake_bite",
+      "name": "ಹಾವು ಕಚ್ಚುವಿಕೆ",
+      "icon": "🐍",
+      "severity": "critical",
+      "keywords": [
+        "snake",
+        "bite",
+        "venom",
+        "cobra",
+        "viper",
+        "krait",
+        "snake bite",
+        "serpent"
+      ],
+      "description": "ಹಾವು ಕಡಿತ ವಿಷಕಾರಿಯಾಗಬಹುದು ಮತ್ತು ಮಾರಣಾಂತಿಕವಾಗಬಹುದು. ತ್ವರಿತ ಪ್ರತಿಕ್ರಿಯೆ ಅಗತ್ಯ.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "ಹೆಚ್ಚುವರಿ ಕಡಿತಗಳನ್ನು ತಡೆಗಟ್ಟಲು ಹಾವಿನಿಂದ ದೂರ ಸರಿಯಿರಿ",
+        "ತಕ್ಷಣವೇ 108 ಗೆ ಕರೆ ಮಾಡಿ ಅಥವಾ ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆಗೆ ಧಾವಿಸಿ",
+        "ವಿಷ ಹರಡುವುದನ್ನು ನಿಧಾನಗೊಳಿಸಲು ವ್ಯಕ್ತಿಯನ್ನು ಶಾಂತವಾಗಿ ಮತ್ತು ನಿಶ್ಚಲವಾಗಿ ಇರಿಸಿ",
+        "ಕಡಿತದ ಬಳಿ ಇರುವ ಆಭರಣಗಳು ಮತ್ತು ಬಿಗಿಯಾದ ಬಟ್ಟೆಯನ್ನು ತೆಗೆದುಹಾಕಿ",
+        "ಕಚ್ಚಿದ ಅಂಗವನ್ನು ಚಲಿಸದಂತೆ ಇರಿಸಿ ಮತ್ತು ಹೃದಯದ ಮಟ್ಟಕ್ಕಿಂತ ಕೆಳಗೆ ಇರಿಸಿ",
+        "ಊತದ ಅಂಚನ್ನು ಪೆನ್ನಿನಿಂದ ಗುರುತಿಸಿ ಮತ್ತು ಸಮಯವನ್ನು ಗಮನಿಸಿ",
+        "ಗುರುತಿಸುವಿಕೆಗಾಗಿ ಹಾವಿನ ನೋಟವನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳಲು ಪ್ರಯತ್ನಿಸಿ"
+      ],
+      "doList": [
+        "ಬಲಿಪಶುವನ್ನು ಶಾಂತವಾಗಿ ಮತ್ತು ನಿಶ್ಚಲವಾಗಿ ಇರಿಸಿ",
+        "ಕಚ್ಚಿದ ಅಂಗವನ್ನು ಸ್ಪ್ಲಿಂಟ್‌ನೊಂದಿಗೆ ನಿಶ್ಚಲಗೊಳಿಸಿ",
+        "ಉಂಗುರಗಳು, ಕೈಗಡಿಯಾರಗಳು, ಬಿಗಿಯಾದ ಬಟ್ಟೆಯನ್ನು ತೆಗೆದುಹಾಕಿ",
+        "ಸಾಧ್ಯವಾದಷ್ಟು ಬೇಗ ಆಂಟಿ-ವೆನಮ್ ಇರುವ ಆಸ್ಪತ್ರೆಗೆ ಹೋಗಿ",
+        "ಕಡಿತದ ಸಮಯವನ್ನು ಗಮನಿಸಿ",
+        "ಸುರಕ್ಷಿತವಾಗಿದ್ದರೆ ಹಾವಿನ ಫೋಟೋ ತೆಗೆದುಕೊಳ್ಳಿ"
+      ],
+      "dontList": [
+        "ಗಾಯವನ್ನು ಕತ್ತರಿಸಬೇಡಿ ಅಥವಾ ವಿಷವನ್ನು ಹೀರುವ ಪ್ರಯತ್ನ ಮಾಡಬೇಡಿ",
+        "ಟೂರ್ನಿಕೆಟ್ ಹಾಕಬೇಡಿ",
+        "ಐಸ್ ಅಥವಾ ಕೋಲ್ಡ್ ಪ್ಯಾಕ್ ಹಾಕಬೇಡಿ",
+        "ವ್ಯಕ್ತಿಗೆ ಮದ್ಯ ಅಥವಾ ಕೆಫೀನ್ ನೀಡಬೇಡಿ",
+        "ಹಾವನ್ನು ಹಿಡಿಯಲು ಅಥವಾ ಕೊಲ್ಲಲು ಪ್ರಯತ್ನಿಸಬೇಡಿ",
+        "ವಿದ್ಯುತ್ ಆಘಾತವನ್ನು ನೀಡಬೇಡಿ"
+      ],
+      "whenToCallEmergency": "ಎಲ್ಲಾ ಹಾವಿನ ಕಡಿತಗಳಿಗೆ ತಕ್ಷಣ 108 ಗೆ ಕರೆ ಮಾಡಿ. ಪ್ರತಿಯೊಂದು ಕಡಿತವನ್ನು ಸಂಭಾವ್ಯ ವಿಷಕಾರಿ ಎಂದು ಪರಿಗಣಿಸಿ.",
+      "preventionTips": [
+        "ಹಾವು ಪೀಡಿತ ಪ್ರದೇಶಗಳಲ್ಲಿ ಬೂಟುಗಳು ಮತ್ತು ಉದ್ದನೆಯ ಪ್ಯಾಂಟ್ ಧರಿಸಿ",
+        "ರಾತ್ರಿ ನಡೆಯುವಾಗ ಟಾರ್ಚ್ ಬಳಸಿ",
+        "ರಂಧ್ರಗಳಿಗೆ ಅಥವಾ ಬಂಡೆಗಳ ಅಡಿಯಲ್ಲಿ ಕೈ ಹಾಕಬೇಡಿ",
+        "ಇಲಿಗಳನ್ನು ಆಕರ್ಷಿಸುವುದನ್ನು ತಪ್ಪಿಸಲು ಸುತ್ತಮುತ್ತಲಿನ ಪ್ರದೇಶವನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ",
+        "ಮಳೆಗಾಲದಲ್ಲಿ ಜಾಗರೂಕರಾಗಿರಿ"
+      ]
+    },
+    {
+      "id": "choking",
+      "name": "ಉಸಿರುಗಟ್ಟುವಿಕೆ",
+      "icon": "😰",
+      "severity": "critical",
+      "keywords": [
+        "choking",
+        "choke",
+        "throat",
+        "airway",
+        "blocked",
+        "cant breathe",
+        "food stuck",
+        "suffocating"
+      ],
+      "description": "ಯಾವುದಾದರೂ ವಸ್ತುವು ವಾಯುಮಾರ್ಗವನ್ನು ಅಡ್ಡಿಪಡಿಸಿದಾಗ ಉಸಿರುಗಟ್ಟುವಿಕೆ ಸಂಭವಿಸುತ್ತದೆ. ತಕ್ಷಣದ ಕ್ರಮವು ಜೀವವನ್ನು ಉಳಿಸಬಹುದು.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "ವ್ಯಕ್ತಿಯನ್ನು ಕೇಳಿ: ನಿಮಗೆ ಕೆಮ್ಮಲು ಸಾಧ್ಯವೇ? ನಿಮಗೆ ಮಾತನಾಡಲು ಸಾಧ್ಯವೇ?",
+        "ಅವರು ಬಲವಾಗಿ ಕೆಮ್ಮಲು ಸಾಧ್ಯವಾದರೆ, ಕೆಮ್ಮುವುದನ್ನು ಮುಂದುವರಿಸಲು ಪ್ರೋತ್ಸಾಹಿಸಿ",
+        "ಅವರಿಗೆ ಉಸಿರಾಡಲು ಅಥವಾ ಮಾತನಾಡಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ, ಅವರ ಹಿಂದೆ ನಿಂತುಕೊಳ್ಳಿ",
+        "ನಿಮ್ಮ ಮುಷ್ಟಿಯನ್ನು ಅವರ ಹೊಕ್ಕುಳಿನ ಮೇಲೆ ಇರಿಸಿ",
+        "ಇನ್ನೊಂದು ಕೈಯಿಂದ ಮುಷ್ಟಿಯನ್ನು ಹಿಡಿದು ಒಳಕ್ಕೆ ಮತ್ತು ಮೇಲಕ್ಕೆ ತಳ್ಳಿರಿ",
+        "ವಸ್ತುವು ಹೊರಬರುವವರೆಗೆ ಹೊಟ್ಟೆಯ ತಳ್ಳುವಿಕೆಯನ್ನು ಮುಂದುವರಿಸಿ",
+        "ವ್ಯಕ್ತಿಯು ಪ್ರಜ್ಞಾಹೀನರಾದರೆ, ಸಿಪಿಆರ್ ಪ್ರಾರಂಭಿಸಿ ಮತ್ತು 108 ಗೆ ಕರೆ ಮಾಡಿ"
+      ],
+      "doList": [
+        "ವ್ಯಕ್ತಿಯು ಇನ್ನೂ ಭಾಗಶಃ ಉಸಿರಾಡಲು ಸಾಧ್ಯವಾದರೆ ಕೆಮ್ಮಲು ಪ್ರೋತ್ಸಾಹಿಸಿ",
+        "ವಯಸ್ಕರಿಗೆ ಹೈಮ್ಲಿಚ್ ಕುಶಲತೆಯನ್ನು (Heimlich maneuver) ನಿರ್ವಹಿಸಿ",
+        "ಶಿಶುಗಳಿಗೆ: 5 ಬೆನ್ನು ಬಡಿತಗಳು ಮತ್ತು ನಂತರ 5 ಎದೆ ತಳ್ಳುವಿಕೆಗಳು",
+        "ವಸ್ತುವು ಬೇಗನೆ ಹೊರಬರದಿದ್ದರೆ 108 ಗೆ ಕರೆ ಮಾಡಿ",
+        "ವ್ಯಕ್ತಿಯು ಪ್ರಜ್ಞಾಹೀನರಾದರೆ ಸಿಪಿಆರ್ ಪ್ರಾರಂಭಿಸಿ"
+      ],
+      "dontList": [
+        "ಬ್ಲೈಂಡ್ ಫಿಂಗರ್ ಸ್ವೀಪ್‌ಗಳನ್ನು ಮಾಡಬೇಡಿ",
+        "ಪ್ರಜ್ಞಾಪೂರ್ವಕ ವಯಸ್ಕನ ಬೆನ್ನಿಗೆ ಚಪ್ಪರಿಸಬೇಡಿ (ಹೈಮ್ಲಿಚ್ ಬಳಸಿ)",
+        "ವಸ್ತುವನ್ನು ಕೆಳಕ್ಕೆ ತಳ್ಳಲು ನೀರನ್ನು ನೀಡಬೇಡಿ",
+        "ಗಾಬರಿಯಾಗಬೇಡಿ - ತ್ವರಿತವಾಗಿ ಮತ್ತು ಶಾಂತವಾಗಿ ವರ್ತಿಸಿ"
+      ],
+      "whenToCallEmergency": "ವ್ಯಕ್ತಿಯು ಉಸಿರಾಡಲು, ಮಾತನಾಡಲು ಅಥವಾ ಕೆಮ್ಮಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ ಅಥವಾ ಅವರು ಪ್ರಜ್ಞಾಹೀನರಾದರೆ 108 ಗೆ ಕರೆ ಮಾಡಿ.",
+      "preventionTips": [
+        "ಆಹಾರವನ್ನು ಚೆನ್ನಾಗಿ ಅಗಿಯಿರಿ ಮತ್ತು ನಿಧಾನವಾಗಿ ತಿನ್ನಿರಿ",
+        "ಸಣ್ಣ ವಸ್ತುಗಳನ್ನು ಮಕ್ಕಳಿಂದ ದೂರವಿಡಿ",
+        "ಎಳೆಯ ಮಕ್ಕಳಿಗಾಗಿ ಆಹಾರವನ್ನು ಸಣ್ಣ ತುಂಡುಗಳಾಗಿ ಕತ್ತರಿಸಿ",
+        "ತಿನ್ನುವಾಗ ಮಾತನಾಡುವುದನ್ನು ಅಥವಾ ನಗುವುದನ್ನು ತಪ್ಪಿಸಿ",
+        "ಹೈಮ್ಲಿಚ್ ಕುಶಲತೆಯನ್ನು ಕಲಿಯಿರಿ"
+      ]
+    },
+    {
+      "id": "severe_bleeding",
+      "name": "ತೀವ್ರ ರಕ್ತಸ್ರಾವ",
+      "icon": "🩸",
+      "severity": "critical",
+      "keywords": [
+        "bleeding",
+        "blood",
+        "cut",
+        "wound",
+        "hemorrhage",
+        "laceration",
+        "gash",
+        "blood loss"
+      ],
+      "description": "ತೀವ್ರವಾದ ರಕ್ತಸ್ರಾವವು ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ಜೀವಕ್ಕೆ ಅಪಾಯಕಾರಿಯಾಗಬಹುದು. ತಕ್ಷಣದ ಒತ್ತಡವು ನಿರ್ಣಾಯಕವಾಗಿದೆ.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "Call 108 for severe or uncontrollable bleeding",
+        "Apply direct, firm pressure with a clean cloth or bandage",
+        "Do not remove the cloth if blood soaks through - add more layers",
+        "Elevate the injured area above heart level if possible",
+        "If bleeding is from a limb, apply a tourniquet as last resort",
+        "Keep the person lying down and warm to prevent shock",
+        "Monitor consciousness and breathing"
+      ],
+      "doList": [
+        "Apply direct pressure immediately",
+        "Use clean cloth, gauze, or clothing as a bandage",
+        "Elevate the wound above heart level",
+        "Keep the person warm and calm",
+        "Apply pressure to pressure points if needed"
+      ],
+      "dontList": [
+        "Do NOT remove embedded objects",
+        "Do NOT remove blood-soaked bandages - add more on top",
+        "Do NOT apply a tourniquet unless absolutely necessary",
+        "Do NOT give food or water if surgery may be needed"
+      ],
+      "whenToCallEmergency": "10 ನಿಮಿಷಗಳ ಒತ್ತಡದ ನಂತರವೂ ನಿಲ್ಲದ ರಕ್ತಸ್ರಾವಕ್ಕೆ ಅಥವಾ ರಕ್ತವು ಚಿಮ್ಮುತ್ತಿದ್ದರೆ 108 ಗೆ ಕರೆ ಮಾಡಿ.",
+      "preventionTips": [
+        "ಚೂಪಾದ ವಸ್ತುಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಹ್ಯಾಂಡಲ್ ಮಾಡಿ",
+        "ಪ್ರಥಮ ಚಿಕಿತ್ಸಾ ಕಿಟ್ ಅನ್ನು ಲಭ್ಯವಿರಿಸಿ",
+        "ಮೂಲ ಗಾಯದ ಆರೈಕೆ ತಂತ್ರಗಳನ್ನು ಕಲಿಯಿರಿ",
+        "ಅಪಾಯಕಾರಿ ಚಟುವಟಿಕೆಗಳ ಸಮಯದಲ್ಲಿ ರಕ್ಷಣಾತ್ಮಕ ಸಾಧನಗಳನ್ನು ಧರಿಸಿ"
+      ]
+    },
+    {
+      "id": "burns",
+      "name": "ಸುಟ್ಟ ಗಾಯಗಳು",
+      "icon": "🔥",
+      "severity": "high",
+      "keywords": [
+        "burn",
+        "fire",
+        "scald",
+        "hot water",
+        "steam",
+        "chemical burn",
+        "acid",
+        "heat"
+      ],
+      "description": "ಸುಟ್ಟಗಾಯಗಳು ಸಣ್ಣದಿಂದ ಜೀವಕ್ಕೆ ಅಪಾಯಕಾರಿಯಾದವರೆಗೆ ಇರಬಹುದು. ಸರಿಯಾದ ಪ್ರಥಮ ಚಿಕಿತ್ಸೆಯು ಹೆಚ್ಚಿನ ಹಾನಿಯನ್ನು ತಡೆಯುತ್ತದೆ.",
+      "urgencyLevel": 4,
+      "immediateSteps": [
+        "ವ್ಯಕ್ತಿಯನ್ನು ಸುಟ್ಟ ಗಾಯದ ಮೂಲದಿಂದ ದೂರ ಸರಿಸಿ",
+        "ಸುಟ್ಟ ಗಾಯವನ್ನು ತಂಪಾದ (ತಣ್ಣನೆಯಲ್ಲ) ಹರಿಯುವ ನೀರಿನಲ್ಲಿ 10-20 ನಿಮಿಷಗಳ ಕಾಲ ತಂಪಾಗಿಸಿ",
+        "ಸುಟ್ಟ ಗಾಯದ ಬಳಿ ಇರುವ ಬಟ್ಟೆ ಮತ್ತು ಆಭರಣಗಳನ್ನು ತೆಗೆದುಹಾಕಿ (ಅಂಟಿಕೊಂಡಿರದಿದ್ದರೆ)",
+        "ಸುಟ್ಟ ಗಾಯವನ್ನು ಬರಡಾದ, ಅಂಟಿಕೊಳ್ಳದ ಬ್ಯಾಂಡೇಜ್‌ನಿಂದ ಸಡಿಲವಾಗಿ ಮುಚ್ಚಿ",
+        "ರಾಸಾಯನಿಕ ಸುಟ್ಟಗಾಯಗಳಿಗೆ, ಕನಿಷ್ಠ 20 ನಿಮಿಷಗಳ ಕಾಲ ನೀರಿನಿಂದ ತೊಳೆಯಿರಿ",
+        "ಐಸ್, ಬೆಣ್ಣೆ, ಟೂತ್‌ಪೇಸ್ಟ್ ಅಥವಾ ಮನೆಮದ್ದುಗಳನ್ನು ಹಚ್ಚಬೇಡಿ",
+        "ನಿಮ್ಮ ಅಂಗೈಗಿಂತ ದೊಡ್ಡದಾದ ಸುಟ್ಟಗಾಯಗಳಿಗೆ ವೈದ್ಯಕೀಯ ಸಹಾಯ ಪಡೆಯಿರಿ"
+      ],
+      "doList": [
+        "Cool with running water for 10-20 minutes",
+        "Cover loosely with sterile bandage",
+        "Take over-the-counter pain relief if needed",
+        "Keep the person hydrated",
+        "Watch for signs of shock"
+      ],
+      "dontList": [
+        "Do NOT apply ice directly to the burn",
+        "Do NOT apply butter, oil, or toothpaste",
+        "Do NOT break blisters",
+        "Do NOT remove clothing stuck to the burn",
+        "Do NOT use fluffy cotton on the burn"
+      ],
+      "whenToCallEmergency": "ದೊಡ್ಡ ಪ್ರದೇಶಗಳನ್ನು ಒಳಗೊಂಡ ಸುಟ್ಟಗಾಯಗಳು, ಮುಖ/ಕೈಗಳು/ಕೀಲುಗಳ ಮೇಲಿನ ಸುಟ್ಟಗಾಯಗಳು ಅಥವಾ ವ್ಯಕ್ತಿಯು ಆಘಾತದ ಚಿಹ್ನೆಗಳನ್ನು ತೋರಿಸಿದರೆ 108 ಗೆ ಕರೆ ಮಾಡಿ.",
+      "preventionTips": [
+        "ಬಿಸಿ ದ್ರವಗಳನ್ನು ಮಕ್ಕಳಿಂದ ದೂರವಿಡಿ",
+        "ಸ್ನಾನ ಮಾಡುವ ಮೊದಲು ನೀರಿನ ತಾಪಮಾನವನ್ನು ಪರೀಕ್ಷಿಸಿ",
+        "ಅಡುಗೆ ಮಾಡುವಾಗ ಓವನ್ ಮಿಟ್ಸ್ ಬಳಸಿ",
+        "ಅಗ್ನಿಶಾಮಕ ಯಂತ್ರವನ್ನು ಲಭ್ಯವಿರಿಸಿ",
+        "ಹೊಗೆ ಪತ್ತೆಕಾರಕಗಳನ್ನು ಸ್ಥಾಪಿಸಿ"
+      ]
+    },
+    {
+      "id": "fractures",
+      "name": "ಮೂಳೆ ಮುರಿತ",
+      "icon": "🦴",
+      "severity": "high",
+      "keywords": [
+        "fracture",
+        "broken bone",
+        "break",
+        "sprain",
+        "fall",
+        "injury",
+        "bone",
+        "crack"
+      ],
+      "description": "ಮೂಳೆ ಮುರಿತವು ಗಂಭೀರವಾದ ಗಾಯವಾಗಿದೆ. ಸರಿಯಾದ ಸ್ಥಿರೀಕರಣವು ಹೆಚ್ಚಿನ ಗಾಯವನ್ನು ತಡೆಯುತ್ತದೆ.",
+      "urgencyLevel": 3,
+      "immediateSteps": [
+        "ವ್ಯಕ್ತಿಯನ್ನು ಸ್ಥಿರವಾಗಿರಿಸಿ - ಗಾಯಗೊಂಡ ಪ್ರದೇಶವನ್ನು ಚಲಿಸಬೇಡಿ",
+        "ತೆರೆದ ಮುರಿತಗಳು ಅಥವಾ ಬೆನ್ನುಮೂಳೆ/ಕುತ್ತಿಗೆಯ ಗಾಯದ ಶಂಕೆ ಇದ್ದರೆ 108 ಗೆ ಕರೆ ಮಾಡಿ",
+        "ಸ್ಪ್ಲಿಂಟ್ ಅಥವಾ ಪ್ಯಾಡಿಂಗ್ ಬಳಸಿ ಗಾಯಗೊಂಡ ಪ್ರದೇಶವನ್ನು ಸ್ಥಿರಗೊಳಿಸಿ",
+        "ಊತವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಬಟ್ಟೆಯಲ್ಲಿ ಸುತ್ತಿದ ಐಸ್ ಅನ್ನು ಹಚ್ಚಿ",
+        "ಸಾಧ್ಯವಾದರೆ ಗಾಯಗೊಂಡ ಅಂಗವನ್ನು ಮೇಲಕ್ಕೆತ್ತಿ",
+        "ಸೌಮ್ಯವಾದ ಒತ್ತಡದೊಂದಿಗೆ ಯಾವುದೇ ರಕ್ತಸ್ರಾವವನ್ನು ನಿಯಂತ್ರಿಸಿ",
+        "ಆಘಾತದ ಚಿಹ್ನೆಗಳಿಗಾಗಿ ಗಮನಿಸಿ"
+      ],
+      "doList": [
+        "Immobilize the area above and below the fracture",
+        "Apply ice wrapped in cloth",
+        "Keep the person comfortable and warm",
+        "Support the injury with pillows or padding",
+        "Get medical imaging to confirm fracture type"
+      ],
+      "dontList": [
+        "Do NOT try to straighten or realign the bone",
+        "Do NOT move the person if spine injury is suspected",
+        "Do NOT apply ice directly to skin",
+        "Do NOT let the person bear weight on the injury"
+      ],
+      "whenToCallEmergency": "ತೆರೆದ ಮುರಿತಗಳು, ಶಂಕಿತ ಬೆನ್ನುಮೂಳೆ/ಕುತ್ತಿಗೆ ಗಾಯಗಳು ಅಥವಾ ವ್ಯಕ್ತಿಯು ಚಲಿಸಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ 108 ಗೆ ಕರೆ ಮಾಡಿ.",
+      "preventionTips": [
+        "ಕ್ಯಾಲ್ಸಿಯಂ ಮತ್ತು ವಿಟಮಿನ್ ಡಿ ಸಮರ್ಪಕ ಸೇವನೆಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ",
+        "ಕ್ರೀಡೆಗಳ ಸಮಯದಲ್ಲಿ ಸರಿಯಾದ ಸುರಕ್ಷತಾ ಸಾಧನಗಳನ್ನು ಬಳಸಿ",
+        "ಮನೆಯಿಂದ ಬೀಳುವ ಅಪಾಯಗಳನ್ನು ತೆಗೆದುಹಾಕಿ",
+        "ಸೂಕ್ತವಾದ ಪಾದರಕ್ಷೆಗಳನ್ನು ಧರಿಸಿ",
+        "ಮೂಳೆಗಳನ್ನು ಬಲಪಡಿಸಲು ನಿಯಮಿತವಾಗಿ ವ್ಯಾಯಾಮ ಮಾಡಿ"
+      ]
+    },
+    {
+      "id": "drowning",
+      "name": "ಮುಳುಗುವಿಕೆ",
+      "icon": "🌊",
+      "severity": "critical",
+      "keywords": [
+        "drowning",
+        "water",
+        "swimming",
+        "pool",
+        "river",
+        "submerged",
+        "underwater",
+        "cant swim"
+      ],
+      "description": "ಮುಳುಗುವಿಕೆಯು ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ಸಾವಿಗೆ ಕಾರಣವಾಗಬಹುದು. ರಕ್ಷಣೆ ಮತ್ತು ಪುನರುಜ್ಜೀವನಕ್ಕಾಗಿ ಪ್ರತಿ ಸೆಕೆಂಡ್ ಮುಖ್ಯವಾಗಿದೆ.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "ತಕ್ಷಣ 108 ಗೆ ಕರೆ ಮಾಡಿ",
+        "ನಿಮ್ಮನ್ನು ಅಪಾಯಕ್ಕೆ ಸಿಲುಕಿಸದೆ ವ್ಯಕ್ತಿಯನ್ನು ನೀರಿನಿಂದ ಹೊರತೆಗೆಯಿರಿ",
+        "ಉಸಿರಾಟ ಮತ್ತು ಪ್ರಜ್ಞೆಯನ್ನು ಪರೀಕ್ಷಿಸಿ",
+        "ಉಸಿರಾಟವಿಲ್ಲದಿದ್ದರೆ, ತಕ್ಷಣವೇ ಕೃತಕ ಉಸಿರಾಟವನ್ನು ಪ್ರಾರಂಭಿಸಿ",
+        "ಸಿಪಿಆರ್ ಪ್ರಾರಂಭಿಸಿ: 30 ಎದೆಯ ಒತ್ತಡಗಳು, 2 ಕೃತಕ ಉಸಿರಾಟಗಳು",
+        "ತುರ್ತು ಸೇವೆಗಳು ಬರುವವರೆಗೆ ಸಿಪಿಆರ್ ಮುಂದುವರಿಸಿ",
+        "ಉಸಿರಾಟವು ಪುನರಾರಂಭವಾದರೆ ಚೇತರಿಕೆ ಸ್ಥಿತಿಯಲ್ಲಿ (recovery position) ಇರಿಸಿ"
+      ],
+      "doList": [
+        "ತಕ್ಷಣ ಸಹಾಯಕ್ಕಾಗಿ ಕರೆ ಮಾಡಿ",
+        "ಸಾಧ್ಯವಾದರೆ ರಕ್ಷಿಸಲು ಉದ್ದನೆಯ ಕೋಲು ಅಥವಾ ಹಗ್ಗ ಬಳಸಿ",
+        "ಉಸಿರಾಡದಿದ್ದರೆ ತಕ್ಷಣ ಸಿಪಿಆರ್ ಪ್ರಾರಂಭಿಸಿ",
+        "ರಕ್ಷಣೆಯ ನಂತರ ವ್ಯಕ್ತಿಯನ್ನು ಬೆಚ್ಚಗಿಡಿ",
+        "ವ್ಯಕ್ತಿಯು ಚೆನ್ನಾಗಿಯೇ ಕಂಡರೂ ವೈದ್ಯಕೀಯ ತಪಾಸಣೆ ಮಾಡಿಸಿ"
+      ],
+      "dontList": [
+        "ನೀವು ಈಜುಪಟುವಲ್ಲದಿದ್ದರೆ ನೀರಿಗೆ ಜಿಗಿಯಬೇಡಿ",
+        "ಶ್ವಾಸಕೋಶದಿಂದ ನೀರನ್ನು ಹೊರಹಾಕಲು ಪ್ರಯತ್ನಿಸಬೇಡಿ",
+        "ಸಿಪಿಆರ್ ಅನ್ನು ಬೇಗನೆ ಬಿಡಬೇಡಿ",
+        "ರಕ್ಷಣೆಯ ನಂತರ ವ್ಯಕ್ತಿಯನ್ನು ಒಬ್ಬಂಟಿಯಾಗಿ ಬಿಡಬೇಡಿ"
+      ],
+      "whenToCallEmergency": "ಯಾವುದೇ ಮುಳುಗುವಿಕೆ ಘಟನೆಗೆ ತಕ್ಷಣ 108 ಗೆ ಕರೆ ಮಾಡಿ.",
+      "preventionTips": [
+        "ಈಜುವುದನ್ನು ಕಲಿಯಿರಿ",
+        "ಎಂದಿಗೂ ಒಬ್ಬಂಟಿಯಾಗಿ ಈಜಬೇಡಿ",
+        "ನೀರಿನ ಬಳಿ ಮಕ್ಕಳನ್ನು ಯಾವಾಗಲೂ ಗಮನಿಸಿ",
+        "ದೋಣಿ ಪ್ರಯಾಣದ ಸಮಯದಲ್ಲಿ ಲೈಫ್ ಜಾಕೆಟ್ ಬಳಸಿ",
+        "ನೀರಿನ ಬಳಿ ಮದ್ಯಪಾನವನ್ನು ತಪ್ಪಿಸಿ"
+      ]
+    },
+    {
+      "id": "electric_shock",
+      "name": "ವಿದ್ಯುತ್ ಆಘಾತ",
+      "icon": "⚡",
+      "severity": "critical",
+      "keywords": [
+        "electric",
+        "shock",
+        "electrocution",
+        "current",
+        "wire",
+        "lightning",
+        "voltage",
+        "electrocuted"
+      ],
+      "description": "ವಿದ್ಯುತ್ ಗಾಯಗಳು ಬಾಹ್ಯವಾಗಿ ಕಾಣಿಸದ ಆಂತರಿಕ ಹಾನಿಯನ್ನು ಉಂಟುಮಾಡಬಹುದು. ತಕ್ಷಣದ ವೈದ್ಯಕೀಯ ಆರೈಕೆ ಅತ್ಯಗತ್ಯ.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "ವ್ಯಕ್ತಿಯು ಇನ್ನೂ ಮೂಲದೊಂದಿಗೆ ಸಂಪರ್ಕದಲ್ಲಿದ್ದರೆ ಅವರನ್ನು ಮುಟ್ಟಬೇಡಿ",
+        "ಸುರಕ್ಷಿತವಾಗಿದ್ದರೆ ವಿದ್ಯುತ್ ಮೂಲವನ್ನು ಆಫ್ ಮಾಡಿ",
+        "ತಕ್ಷಣ 108 ಗೆ ಕರೆ ಮಾಡಿ",
+        "ವ್ಯಕ್ತಿಯನ್ನು ಮೂಲದಿಂದ ಬೇರ್ಪಡಿಸಲು ಒಣ, ವಾಹಕವಲ್ಲದ ವಸ್ತುವನ್ನು ಬಳಸಿ",
+        "ಉಸಿರಾಟ ಮತ್ತು ನಾಡಿಯನ್ನು ಪರೀಕ್ಷಿಸಿ",
+        "ವ್ಯಕ್ತಿಯು ಉಸಿರಾಡದಿದ್ದರೆ ಸಿಪಿಆರ್ ಪ್ರಾರಂಭಿಸಿ",
+        "ಯಾವುದೇ ಸುಟ್ಟಗಾಯಗಳನ್ನು ಬರಡಾದ ಬ್ಯಾಂಡೇಜ್‌ನಿಂದ ಮುಚ್ಚಿ"
+      ],
+      "doList": [
+        "Ensure the power source is off before touching the person",
+        "Call emergency services immediately",
+        "Begin CPR if needed",
+        "Treat any visible burns",
+        "Monitor for cardiac abnormalities"
+      ],
+      "dontList": [
+        "Do NOT touch someone still connected to electrical source",
+        "Do NOT use wet objects to separate from source",
+        "Do NOT move the person if spine injury is suspected",
+        "Do NOT underestimate internal injuries"
+      ],
+      "whenToCallEmergency": "ಎಲ್ಲಾ ವಿದ್ಯುತ್ ಗಾಯಗಳಿಗೆ 108 ಗೆ ಕರೆ ಮಾಡಿ. ಆಂತರಿಕ ಹಾನಿ ಕಾಣಿಸದಿರಬಹುದು.",
+      "preventionTips": [
+        "ವಿದ್ಯುತ್ ಉಪಕರಣಗಳನ್ನು ನೀರಿನಿಂದ ದೂರವಿಡಿ",
+        "ಸರ್ಕ್ಯೂಟ್ ಬ್ರೇಕರ್ ಮತ್ತು ಗ್ರೌಂಡಿಂಗ್ ಬಳಸಿ",
+        "ಹಾನಿಗೊಳಗಾದ ವಿದ್ಯುತ್ ತಂತಿಗಳನ್ನು ಬಳಸಬೇಡಿ",
+        "ಮಕ್ಕಳ ಸುತ್ತ ಬಳಕೆಯಾಗದ ಔಟ್‌ಲೆಟ್‌ಗಳನ್ನು ಮುಚ್ಚಿ",
+        "ಮಿಂಚಿನ ಸಂದರ್ಭದಲ್ಲಿ ಒಳಾಂಗಣದಲ್ಲೇ ಇರಿ"
+      ]
+    },
+    {
+      "id": "poisoning",
+      "name": "ವಿಷ ಸೇವನೆ",
+      "icon": "☠️",
+      "severity": "critical",
+      "keywords": [
+        "poison",
+        "toxic",
+        "ingested",
+        "swallowed",
+        "chemical",
+        "overdose",
+        "vomiting",
+        "pesticide"
+      ],
+      "description": "ವಿಷ ಸೇವನೆಗೆ ವಸ್ತುವನ್ನು ಅವಲಂಬಿಸಿ ನಿರ್ದಿಷ್ಟ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿರುತ್ತದೆ. ತ್ವರಿತ ಗುರುತಿಸುವಿಕೆ ನಿರ್ಣಾಯಕವಾಗಿದೆ.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "ತಕ್ಷಣ 108 ಅಥವಾ ವಿಷ ನಿಯಂತ್ರಣ ಕೇಂದ್ರಕ್ಕೆ ಕರೆ ಮಾಡಿ",
+        "ಸಾಧ್ಯವಾದರೆ ವಸ್ತುವನ್ನು ಗುರುತಿಸಿ - ಪಾತ್ರೆಯನ್ನು ಇಟ್ಟುಕೊಳ್ಳಿ",
+        "ಪ್ರಜ್ಞೆ ಇದ್ದರೆ, ವೈದ್ಯರು ಹೇಳದ ಹೊರತು ವಾಂತಿ ಮಾಡಿಸಬೇಡಿ",
+        "ವಿಷವು ಚರ್ಮದ ಮೇಲಿದ್ದರೆ, ಕಲುಷಿತ ಬಟ್ಟೆಯನ್ನು ತೆಗೆದುಹಾಕಿ ಮತ್ತು ನೀರಿನಿಂದ ತೊಳೆಯಿರಿ",
+        "ವಿಷವನ್ನು ಉಸಿರಾಡಿದರೆ, ತಕ್ಷಣ ಶುದ್ಧ ಗಾಳಿಗೆ ಹೋಗಿ",
+        "ಪ್ರಜ್ಞಾಹೀನರಾಗಿದ್ದರೆ, ಚೇತರಿಕೆ ಸ್ಥಿತಿಯಲ್ಲಿ ಇರಿಸಿ",
+        "ಉಸಿರಾಟವನ್ನು ಗಮನಿಸಿ ಮತ್ತು ಸಿಪಿಆರ್ ಮಾಡಲು ಸಿದ್ಧರಾಗಿರಿ"
+      ],
+      "doList": [
+        "Call poison control or 108 immediately",
+        "Keep the substance container for identification",
+        "Note the time and amount of exposure",
+        "Rinse skin or eyes if exposed to chemicals",
+        "Keep the person calm"
+      ],
+      "dontList": [
+        "Do NOT induce vomiting unless directed by medical professional",
+        "Do NOT give anything by mouth to an unconscious person",
+        "Do NOT wait for symptoms to appear before calling for help",
+        "Do NOT neutralize poison with another substance"
+      ],
+      "whenToCallEmergency": "ಯಾವುದೇ ಶಂಕಿತ ವಿಷ ಸೇವನೆಗೆ ತಕ್ಷಣ 108 ಗೆ ಕರೆ ಮಾಡಿ.",
+      "preventionTips": [
+        "ರಾಸಾಯನಿಕ ಮತ್ತು ಔಷಧಿಗಳನ್ನು ಮಕ್ಕಳ ಕೈಗೆ ಸಿಗದಂತೆ ಸಂಗ್ರಹಿಸಿ",
+        "ಉತ್ಪನ್ನಗಳನ್ನು ಮೂಲ ಲೇಬಲ್ ಮಾಡಿದ ಪಾತ್ರೆಗಳಲ್ಲಿ ಇರಿಸಿ",
+        "ಶುಚಿಗೊಳಿಸುವ ಉತ್ಪನ್ನಗಳನ್ನು ಎಂದಿಗೂ ಮಿಶ್ರಣ ಮಾಡಬೇಡಿ",
+        "ಯಾವುದೇ ರಾಸಾಯನಿಕ ಉತ್ಪನ್ನವನ್ನು ಬಳಸುವ ಮೊದಲು ಲೇಬಲ್ ಓದಿ",
+        "ಕಾರ್ಬನ್ ಮಾನಾಕ್ಸೈಡ್ ಪತ್ತೆಕಾರಕಗಳನ್ನು ಸ್ಥಾಪಿಸಿ"
+      ]
+    },
+    {
+      "id": "fainting",
+      "name": "ಮೂರ್ಛೆ ತಪ್ಪುವುದು",
+      "icon": "😵",
+      "severity": "high",
+      "keywords": [
+        "faint",
+        "unconscious",
+        "collapse",
+        "passed out",
+        "dizzy",
+        "blackout",
+        "syncope",
+        "unresponsive"
+      ],
+      "description": "ಮೂರ್ಛೆ ತಪ್ಪುವುದು ಮಿದುಳಿಗೆ ರಕ್ತದ ಹರಿವು ಕಡಿಮೆಯಾಗುವುದರಿಂದ ಉಂಟಾಗುವ ಪ್ರಜ್ಞೆಯ ತಾತ್ಕಾಲಿಕ ನಷ್ಟವಾಗಿದೆ.",
+      "urgencyLevel": 3,
+      "immediateSteps": [
+        "ವ್ಯಕ್ತಿಯನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ ಅಥವಾ ಸುರಕ್ಷಿತವಾಗಿ ನೆಲಕ್ಕೆ ಇಳಿಸಿ",
+        "ಅವರನ್ನು ಬೆನ್ನಿನ ಮೇಲೆ ಮಲಗಿಸಿ",
+        "ಅವರ ಕಾಲುಗಳನ್ನು ಹೃದಯದ ಮಟ್ಟಕ್ಕಿಂತ ಸುಮಾರು 12 ಇಂಚು ಎತ್ತರಿಸಿ",
+        "ಯಾವುದೇ ಬಿಗಿಯಾದ ಬಟ್ಟೆ, ಬೆಲ್ಟ್ ಅಥವಾ ಕಾಲರ್‌ಗಳನ್ನು ಸಡಿಲಗೊಳಿಸಿ",
+        "ಉಸಿರಾಟ ಮತ್ತು ನಾಡಿಯನ್ನು ಪರೀಕ್ಷಿಸಿ",
+        "ಉಸಿರಾಡದಿದ್ದರೆ, 108 ಗೆ ಕರೆ ಮಾಡಿ ಮತ್ತು ಸಿಪಿಆರ್ ಪ್ರಾರಂಭಿಸಿ",
+        "ಅವರು ಪ್ರಜ್ಞೆ ಮರಳಿದಾಗ, 10 minutes ವರೆಗೆ ಮಲಗಿರಲು ಹೇಳಿ"
+      ],
+      "doList": [
+        "Lay the person flat and elevate legs",
+        "Ensure adequate air circulation",
+        "Offer water once fully conscious",
+        "Check for injuries from the fall",
+        "Monitor for repeated episodes"
+      ],
+      "dontList": [
+        "Do NOT splash water on the face",
+        "Do NOT slap the person",
+        "Do NOT give food or water while unconscious",
+        "Do NOT prop them up in a sitting position"
+      ],
+      "whenToCallEmergency": "ವ್ಯಕ್ತಿಯು 1 ನಿಮಿಷದೊಳಗೆ ಪ್ರಜ್ಞೆ ಮರಳದಿದ್ದರೆ, ಅಥವಾ ಅವರಿಗೆ ಎದೆ ನೋವು, ಉಸಿರಾಟದ ತೊಂದರೆ ಅಥವಾ ಫಿಟ್ಸ್ ಇದ್ದರೆ 108 ಗೆ ಕರೆ ಮಾಡಿ.",
+      "preventionTips": [
+        "ಹೈಡ್ರೀಕರಿಸಿದ ಸ್ಥಿತಿಯಲ್ಲಿರಿ",
+        "ದೀರ್ಘಕಾಲದವರೆಗೆ ನಿಲ್ಲುವುದನ್ನು ತಪ್ಪಿಸಿ",
+        "ಮಲಗಿರುವ ಅಥವಾ ಕುಳಿತಿರುವ ಸ್ಥಿತಿಯಿಂದ ನಿಧಾನವಾಗಿ ಎದ್ದೇಳಿ",
+        "ನಿಯಮಿತವಾಗಿ ಊಟ ಮಾಡಿ",
+        "ಒತ್ತಡ ಮತ್ತು ಆತಂಕವನ್ನು ನಿರ್ವಹಿಸಿ"
+      ]
+    },
+    {
+      "id": "allergic_reaction",
+      "name": "ಅಲರ್ಜಿ ಪ್ರತಿಕ್ರಿಯೆ",
+      "icon": "🤧",
+      "severity": "critical",
+      "keywords": [
+        "allergy",
+        "allergic",
+        "anaphylaxis",
+        "swelling",
+        "hives",
+        "rash",
+        "epinephrine",
+        "reaction"
+      ],
+      "description": "ತೀವ್ರವಾದ ಅಲರ್ಜಿ ಪ್ರತಿಕ್ರಿಯೆಗಳು (ಅನಾಫಿಲ್ಯಾಕ್ಸಿಸ್) ಚಿಕಿತ್ಸೆ ಇಲ್ಲದೆ ನಿಮಿಷಗಳಲ್ಲಿ ಮಾರಣಾಂತಿಕವಾಗಬಹುದು.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "ತೀವ್ರ ಪ್ರತಿಕ್ರಿಯೆಗಳಿಗಾಗಿ ತಕ್ಷಣ 108 ಗೆ ಕರೆ ಮಾಡಿ",
+        "ಎಪಿನೆಫ್ರಿನ್ ಆಟೋ-ಇಂಜೆಕ್ಟರ್ (EpiPen) ಲಭ್ಯವಿದ್ದರೆ ಬಳಸಿ",
+        "ಬಟ್ಟೆಯ ಮೇಲಿಂದಲೂ ಸಹ ಹೊರಗಿನ ತೊಡೆಗೆ ಇಂಜೆಕ್ಟ್ ಮಾಡಿ",
+        "ವ್ಯಕ್ತಿಯನ್ನು ಕಾಲುಗಳನ್ನು ಎತ್ತರಿಸಿ ಮಲಗಿಸಿ",
+        "ಉಸಿರಾಟ ಕಷ್ಟವಾಗಿದ್ದರೆ, ಅವರನ್ನು ಕುಳಿತುಕೊಳ್ಳಲು ಅನುಮತಿಸಿ",
+        "ಬಿಗಿಯಾದ ಬಟ್ಟೆಯನ್ನು ಸಡಿಲಗೊಳಿಸಿ",
+        "ಅಗತ್ಯವಿದ್ದರೆ ಸಿಪಿಆರ್ ಮಾಡಲು ಸಿದ್ಧರಾಗಿರಿ"
+      ],
+      "doList": [
+        "Administer epinephrine immediately if available",
+        "Call emergency services",
+        "Note the allergen that caused the reaction",
+        "Monitor breathing and consciousness",
+        "A second dose of epinephrine may be given after 5-15 minutes"
+      ],
+      "dontList": [
+        "Do NOT wait to see if symptoms improve on their own",
+        "Do NOT have the person stand or walk",
+        "Do NOT give oral medications if swallowing is difficult",
+        "Do NOT assume antihistamines alone will stop anaphylaxis"
+      ],
+      "whenToCallEmergency": "ಅನಾಫಿಲ್ಯಾಕ್ಸಿಸ್‌ನ ಯಾವುದೇ ಲಕ್ಷಣಗಳಿಗೆ ತಕ್ಷಣ 108 ಗೆ ಕರೆ ಮಾಡಿ: ಉಸಿರಾಟದ ತೊಂದರೆ, ಗಂಟಲು/ನಾಲಿಗೆಯ ಊತ.",
+      "preventionTips": [
+        "ಸೂಚಿಸಿದ್ದರೆ ಎಪಿನೆಫ್ರಿನ್ ಆಟೋ-ಇಂಜೆಕ್ಟರ್ ಅನ್ನು ಸದಾ ಜೊತೆಯಲ್ಲಿಡಿ",
+        "ವೈದ್ಯಕೀಯ ಎಚ್ಚರಿಕೆ ಬ್ರೇಸ್ಲೆಟ್ ಧರಿಸಿ",
+        "ನಿಮ್ಮ ಅಲರ್ಜಿಗಳ ಬಗ್ಗೆ ಇತರರಿಗೆ ತಿಳಿಸಿ",
+        "ಆಹಾರದ ಲೇಬಲ್‌ಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಓದಿ",
+        "ತಿಳಿದಿರುವ ಅಲರ್ಜಿಗಳನ್ನು ತಪ್ಪಿಸಿ"
+      ]
+    },
+    {
+      "id": "seizures",
+      "name": "ಫಿಟ್ಸ್",
+      "icon": "⚠️",
+      "severity": "high",
+      "keywords": [
+        "seizure",
+        "epilepsy",
+        "convulsion",
+        "fit",
+        "shaking",
+        "tremor",
+        "spasm"
+      ],
+      "description": "ಫಿಟ್ಸ್ ಎನ್ನುವುದು ಮಿದುಳಿನಲ್ಲಿ ಅನಿಯಂತ್ರಿತ ವಿದ್ಯುತ್ ಚಟುವಟಿಕೆಯನ್ನು ಒಳಗೊಂಡಿರುತ್ತದೆ.",
+      "urgencyLevel": 4,
+      "immediateSteps": [
+        "ಗಟ್ಟಿಯಾದ ಅಥವಾ ಚೂಪಾದ ವಸ್ತುಗಳನ್ನು ಪ್ರದೇಶದಿಂದ ತೆರವುಗೊಳಿಸಿ",
+        "ಅವರ ತಲೆಯ ಕೆಳಗೆ ಮೃದುವಾದದ್ದನ್ನು ಇರಿಸಿ",
+        "ಫಿಟ್ಸ್ ಸಮಯವನ್ನು ಗಮನಿಸಿ",
+        "ವ್ಯಕ್ತಿಯನ್ನು ನಿರ್ಬಂಧಿಸಬೇಡಿ ಅಥವಾ ಅವರ ಬಾಯಿಯಲ್ಲಿ ಏನನ್ನೂ ಹಾಕಬೇಡಿ",
+        "ಸೆಳೆತ ನಿಂತ ನಂತರ ಅವರನ್ನು ಪಕ್ಕಕ್ಕೆ (recovery position) ತಿರುಗಿಸಿ",
+        "ಅವರು ಸಂಪೂರ್ಣವಾಗಿ ಚೇತರಿಸಿಕೊಳ್ಳುವವರೆಗೆ ಅವರ ಜೊತೆಯಲ್ಲೇ ಇರಿ",
+        "ಫಿಟ್ಸ್ 5 ನಿಮಿಷಗಳಿಗಿಂತ ಹೆಚ್ಚು ಕಾಲ ಇದ್ದರೆ 108 ಗೆ ಕರೆ ಮಾಡಿ"
+      ],
+      "doList": [
+        "Protect from injury by clearing surroundings",
+        "Time the seizure",
+        "Place in recovery position after convulsions",
+        "Stay calm and reassure them when they recover",
+        "Note what happened for medical professionals"
+      ],
+      "dontList": [
+        "Do NOT restrain the person",
+        "Do NOT put anything in their mouth",
+        "Do NOT try to hold them down",
+        "Do NOT give food or water until fully alert",
+        "Do NOT panic"
+      ],
+      "whenToCallEmergency": "ಫಿಟ್ಸ್ 5 ನಿಮಿಷಗಳಿಗಿಂತ ಹೆಚ್ಚು ಕಾಲ ಇದ್ದರೆ, ಇದು ಮೊದಲ ಫಿಟ್ಸ್ ಆಗಿದ್ದರೆ ಅಥವಾ ವ್ಯಕ್ತಿಯು ಗಾಯಗೊಂಡಿದ್ದರೆ 108 ಗೆ ಕರೆ ಮಾಡಿ.",
+      "preventionTips": [
+        "ಸೂಚಿಸಿದ ಔಷಧಿಯನ್ನು ನಿಯಮಿತವಾಗಿ ತೆಗೆದುಕೊಳ್ಳಿ",
+        "ಸಮರ್ಪಕ ನಿದ್ರೆ ಮಾಡಿ",
+        "ಒತ್ತಡದ ಮಟ್ಟವನ್ನು ನಿರ್ವಹಿಸಿ",
+        "ತಿಳಿದಿರುವ ಫಿಟ್ಸ್ ಪ್ರಚೋದಕಗಳನ್ನು ತಪ್ಪಿಸಿ",
+        "ವೈದ್ಯಕೀಯ ಐಡಿ ಧರಿಸಿ"
+      ]
+    },
+    {
+      "id": "heat_stroke",
+      "name": "ಬಿಸಿಲ ಹೊಡೆತ",
+      "icon": "🌡️",
+      "severity": "critical",
+      "keywords": [
+        "heat stroke",
+        "heat",
+        "sun",
+        "sunstroke",
+        "overheating",
+        "dehydration",
+        "hot",
+        "temperature"
+      ],
+      "description": "ಬಿಸಿಲ ಹೊಡೆತವು ವೈದ್ಯಕೀಯ ತುರ್ತುಸ್ಥಿತಿಯಾಗಿದ್ದು, ದೇಹದ ಉಷ್ಣತೆಯು 104°F (40°C) ಮೀರುತ್ತದೆ.",
+      "urgencyLevel": 5,
+      "immediateSteps": [
+        "ತಕ್ಷಣ 108 ಗೆ ಕರೆ ಮಾಡಿ - ಇದು ವೈದ್ಯಕೀಯ ತುರ್ತುಸ್ಥಿತಿ",
+        "ವ್ಯಕ್ತಿಯನ್ನು ತಂಪಾದ, ನೆರಳಿನ ಪ್ರದೇಶಕ್ಕೆ ಸರಿಸಿ",
+        "ಹೆಚ್ಚುವರಿ ಬಟ್ಟೆಗಳನ್ನು ತೆಗೆದುಹಾಕಿ",
+        "ವ್ಯಕ್ತಿಯನ್ನು ವೇಗವಾಗಿ ತಂಪಾಗಿಸಿ: ಕುತ್ತಿಗೆ, ಬಗಲುಗಳಿಗೆ ಐಸ್ ಪ್ಯಾಕ್ ಹಚ್ಚಿ",
+        "ತಂಪಾದ ನೀರಿನಿಂದ ಮಿಸ್ಟ್ ಮಾಡುವಾಗ ವ್ಯಕ್ತಿಗೆ ಗಾಳಿ ಹಾಕಿ",
+        "ಪ್ರಜ್ಞೆ ಇದ್ದರೆ, ತಂಪಾದ ನೀರಿನ ಸಣ್ಣ ಸಿಪ್‌ಗಳನ್ನು ನೀಡಿ",
+        "ತಾಪಮಾನ ಮತ್ತು ಪ್ರಜ್ಞೆಯನ್ನು ಗಮನಿಸಿ"
+      ],
+      "doList": [
+        "Move to cool environment immediately",
+        "Cool the body as quickly as possible",
+        "Apply cold compresses to pulse points",
+        "Give cool water if conscious",
+        "Monitor body temperature"
+      ],
+      "dontList": [
+        "Do NOT give aspirin or acetaminophen for heat stroke fever",
+        "Do NOT give fluids if unconscious",
+        "Do NOT use alcohol rubs to cool the body",
+        "Do NOT ignore early warning signs like cramping or exhaustion"
+      ],
+      "whenToCallEmergency": "ತಕ್ಷಣ 108 ಗೆ ಕರೆ ಮಾಡಿ. ಬಿಸಿಲ ಹೊಡೆತವು ಅಂಗಾಂಗ ಹಾನಿ ಮತ್ತು ಸಾವಿಗೆ ಕಾರಣವಾಗಬಹುದು.",
+      "preventionTips": [
+        "ಬಿಸಿ ವಾತಾವರಣದಲ್ಲಿ ಹೈಡ್ರೀಕರಿಸಿದ ಸ್ಥಿತಿಯಲ್ಲಿರಿ",
+        "ಪೀಕ್ ಶಾಖದ ಸಮಯದಲ್ಲಿ ಹೊರಾಂಗಣ ಚಟುವಟಿಕೆಯನ್ನು ತಪ್ಪಿಸಿ",
+        "ಹಗುರವಾದ, ಸಡಿಲವಾದ ಬಟ್ಟೆಗಳನ್ನು ಧರಿಸಿ",
+        "ನಿಲ್ಲಿಸಿದ ಕಾರಿನಲ್ಲಿ ಯಾರನ್ನೂ ಬಿಡಬೇಡಿ",
+        "ಚಟುವಟಿಕೆಯ ಸಮಯದಲ್ಲಿ ನೆರಳಿನಲ್ಲಿ ವಿರಾಮ ತೆಗೆದುಕೊಳ್ಳಿ"
+      ]
+    },
+    {
+      "id": "dog_bite",
+      "name": "ನಾಯಿ ಕಡಿತ",
+      "icon": "🐕",
+      "severity": "high",
+      "keywords": [
+        "dog bite",
+        "bite",
+        "rabies",
+        "animal bite",
+        "dog attack",
+        "wound",
+        "dog"
+      ],
+      "description": "ನಾಯಿ ಕಡಿತವು ಸೋಂಕು ಮತ್ತು ರೇಬಿಸ್‌ಗೆ ಕಾರಣವಾಗಬಹುದು. ಸರಿಯಾದ ಗಾಯದ ಆರೈಕೆ ಮತ್ತು ವೈದ್ಯಕೀಯ ಅನುಸರಣೆ ಅತ್ಯಗತ್ಯ.",
+      "urgencyLevel": 3,
+      "immediateSteps": [
+        "ಪ್ರಾಣಿಯಿಂದ ದೂರವಿರುವ ಸುರಕ್ಷಿತ ಸ್ಥಳಕ್ಕೆ ಸವರಿಯಿರಿ",
+        "ಗಾಯವನ್ನು ಸೋಪು ಮತ್ತು ಹರಿಯುವ ನೀರಿನಿಂದ 10-15 ನಿಮಿಷಗಳ ಕಾಲ ಚೆನ್ನಾಗಿ ತೊಳೆಯಿರಿ",
+        "ಆಂಟಿಸೆಪ್ಟಿಕ್ ದ್ರಾವಣವನ್ನು ಹಚ್ಚಿ",
+        "ಸ್ವಚ್ಛವಾದ ಬಟ್ಟೆ ಮತ್ತು ಸೌಮ್ಯವಾದ ಒತ್ತಡದೊಂದಿಗೆ ರಕ್ತಸ್ರಾವವನ್ನು ನಿಯಂತ್ರಿಸಿ",
+        "ಬರಡಾದ ಬ್ಯಾಂಡೇಜ್‌ನಿಂದ ಮುಚ್ಚಿ",
+        "ನಾಯಿಯ ವಿವರಗಳನ್ನು ಗಮನಿಸಿ (ಸಾಕುಪ್ರಾಣಿ/ಬೀದಿ ನಾಯಿ, ಲಸಿಕೆ ಸ್ಥಿತಿ)",
+        "24 ಗಂಟೆಗಳ ಒಳಗೆ ಆಂಟಿ-ರೇಬಿಸ್ ಚಿಕಿತ್ಸೆಗಾಗಿ ಆಸ್ಪತ್ರೆಗೆ ಭೇಟಿ ನೀಡಿ"
+      ],
+      "doList": [
+        "Wash wound extensively with soap and water",
+        "Apply antiseptic",
+        "Get anti-rabies vaccination as prescribed",
+        "Complete the full course of vaccination",
+        "Report stray dog bites to local authorities"
+      ],
+      "dontList": [
+        "Do NOT suture the wound immediately (increases rabies risk)",
+        "Do NOT apply home remedies like turmeric or chili",
+        "Do NOT ignore even minor bites or scratches",
+        "Do NOT delay anti-rabies treatment"
+      ],
+      "whenToCallEmergency": "ಎಲ್ಲಾ ನಾಯಿ ಕಡಿತಗಳಿಗೆ ತಕ್ಷಣ ವೈದ್ಯಕೀಯ ಆರೈಕೆಯನ್ನು ಪಡೆಯಿರಿ. ರೇಬಿಸ್ ಮಾರಣಾಂತಿಕ ಆದರೆ ಲಸಿಕೆಯಿಂದ ತಡೆಗಟ್ಟಬಹುದು.",
+      "preventionTips": [
+        "ಅಪರಿಚಿತ ನಾಯಿಗಳನ್ನು ಸಮೀಪಿಸುವುದನ್ನು ತಪ್ಪಿಸಿ",
+        "ತಿನ್ನುವಾಗ ಅಥವಾ ಮಲಗಿರುವಾಗ ನಾಯಿಗಳಿಗೆ ತೊಂದರೆ ಕೊಡಬೇಡಿ",
+        "ನಾಯಿಗಳ ಸುತ್ತ ಹೇಗೆ ವರ್ತಿಸಬೇಕು ಎಂದು ಮಕ್ಕಳಿಗೆ ಕಲಿಸಿ",
+        "ಸಾಕು ನಾಯಿಗಳಿಗೆ ರೇಬಿಸ್ ವಿರುದ್ಧ ಲಸಿಕೆ ಹಾಕಿ",
+        "ಬೀದಿ ನಾಯಿಗಳ ಸಮಸ್ಯೆಗಳನ್ನು ಸ್ಥಳೀಯ ಅಧಿಕಾರಿಗಳಿಗೆ ವರದಿ ಮಾಡಿ"
+      ]
+    },
+    {
+      "id": "asthma_attack",
+      "name": "ಉಬ್ಬಸದ ಅಟ್ಯಾಕ್",
+      "icon": "🫁",
+      "severity": "high",
+      "keywords": [
+        "asthma",
+        "breathing",
+        "inhaler",
+        "wheeze",
+        "cough",
+        "chest tight",
+        "bronchial",
+        "respiratory"
+      ],
+      "description": "ಆಸ್ತಮಾ ಅಟ್ಯಾಕ್ ಉಸಿರಾಟದ ಮಾರ್ಗವನ್ನು ಕಿರಿದಾಗಿಸುತ್ತದೆ, ಉಸಿರಾಟವನ್ನು ಕಷ್ಟಕರವಾಗಿಸುತ್ತದೆ.",
+      "urgencyLevel": 4,
+      "immediateSteps": [
+        "ವ್ಯಕ್ತಿಯು ನೇರವಾಗಿ ಕುಳಿತುಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡಿ - ಅವರನ್ನು ಮಲಗಿಸಬೇಡಿ",
+        "ಅವರ ಪಾರುಗಾಣಿಕಾ ಇನ್ಹೇಲರ್ (ಸಾಮಾನ್ಯವಾಗಿ ನೀಲಿ) ಬಳಸಲು ಸಹಾಯ ಮಾಡಿ",
+        "ಶಾಂತವಾಗಿರಿ ಮತ್ತು ನಿಧಾನವಾಗಿ, ಆಳವಾಗಿ ಉಸಿರಾಡಲು ಪ್ರೋತ್ಸಾಹಿಸಿ",
+        "ಕುತ್ತಿಗೆ ಮತ್ತು ಎದೆಯ ಸುತ್ತಲಿನ ಬಿಗಿಯಾದ ಬಟ್ಟೆಯನ್ನು ಸಡಿಲಗೊಳಿಸಿ",
+        "ಇನ್ಹೇಲರ್ ಲಭ್ಯವಿಲ್ಲದಿದ್ದರೆ, ತಕ್ಷಣ 108 ಗೆ ಕರೆ ಮಾಡಿ",
+        "ಇನ್ಹೇಲರ್ ಬಳಸಿದ ನಂತರವೂ ಸುಧಾರಣೆ ಇಲ್ಲದಿದ್ದರೆ, 108 ಗೆ ಕರೆ ಮಾಡಿ",
+        "ತಿಳಿದಿರುವ ಯಾವುದೇ ಪ್ರಚೋದಕಗಳಿಂದ (ಧೂಳು, ಹೊಗೆ) ದೂರ ಸರಿಸಿ"
+      ],
+      "doList": [
+        "Help them sit upright",
+        "Assist with rescue inhaler",
+        "Keep them calm",
+        "Remove from trigger environment",
+        "Call 108 if inhaler does not help"
+      ],
+      "dontList": [
+        "Do NOT lay the person down",
+        "Do NOT give them cold water",
+        "Do NOT panic - it will worsen their anxiety",
+        "Do NOT delay using the inhaler"
+      ],
+      "whenToCallEmergency": "ಇನ್ಹೇಲರ್ ಪರಿಹಾರ ನೀಡದಿದ್ದರೆ, ತುಟಿಗಳು/ಬೆರಳುಗಳು ನೀಲಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿದರೆ ಅಥವಾ ಮಾತನಾಡಲು ತೊಂದರೆಯಾದರೆ 108 ಗೆ ಕರೆ ಮಾಡಿ.",
+      "preventionTips": [
+        "ಯಾವಾಗಲೂ ಪಾರುಗಾಣಿಕಾ ಇನ್ಹೇಲರ್ ಅನ್ನು ಜೊತೆಯಲ್ಲಿಡಿ",
+        "ಪ್ರಚೋದಕಗಳನ್ನು ಗುರುತಿಸಿ ಮತ್ತು ತಪ್ಪಿಸಿ",
+        "ಸೂಚಿಸಿದಂತೆ ತಡೆಗಟ್ಟುವ ಔಷಧಿಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ",
+        "ವಾಸಸ್ಥಳಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ಮತ್ತು ಧೂಳು ಮುಕ್ತವಾಗಿಡಿ",
+        "ಆಸ್ತಮಾ ಕ್ರಿಯಾ ಯೋಜನೆಯನ್ನು ಹೊಂದಿರಿ"
+      ]
+    }
+  ]
+}
